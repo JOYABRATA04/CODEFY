@@ -1,9 +1,13 @@
 """Run with Python 3 locally, or add --live after publishing on GitHub Pages."""
 from argparse import ArgumentParser
+from email.utils import parsedate_to_datetime
+from http.client import IncompleteRead
+import sys
+import time
 from html.parser import HTMLParser
 import json
 from pathlib import Path
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import urlopen
 from xml.etree import ElementTree
@@ -20,11 +24,43 @@ def check(condition, issue):
         raise SystemExit("Check failed • " + issue)
 
 
+def fetch(url, *, destination=None, missing=False):
+    """Retry transient GET failures only. Never substitute local content."""
+    for attempt, delay in enumerate((2, 4, 0), 1):
+        try:
+            with urlopen(url, timeout=20) as response:
+                check(not missing, "expected HTTP 404 for " + url)
+                check(response.status == 200 and response.url == (destination or url),
+                      f"{url} returned HTTP {response.status} at {response.url}")
+                return response.read().decode("utf-8-sig")
+        except HTTPError as error:
+            error.close()
+            if missing and error.code == 404:
+                return
+            reason = f"HTTP {error.code} {error.reason}"
+            if error.code not in (408, 429, 500, 502, 503, 504):
+                raise SystemExit(f"Check failed • {url} • {reason}") from None
+            retry_after = error.headers.get("Retry-After") if error.headers else None
+            if delay and retry_after:
+                try:
+                    seconds = (int(retry_after) if retry_after.isdecimal() else
+                               parsedate_to_datetime(retry_after).timestamp() - time.time())
+                    delay = max(delay, seconds)
+                except (ValueError, TypeError, OverflowError):
+                    pass
+                if delay > 60:
+                    raise SystemExit(f"Check incomplete • {url} • {reason} • Retry-After {retry_after}") from None
+        except (URLError, TimeoutError, ConnectionError, IncompleteRead) as error:
+            reason = str(error)
+        if not delay:
+            raise SystemExit(f"Check incomplete • {url} • {reason} after {attempt} attempts. Try again later.")
+        print(f"Retry {attempt}/2 • {url} • {reason} • waiting {delay:.1f}s", file=sys.stderr)
+        time.sleep(delay)
+
+
 def read(path, live):
     if live:
-        with urlopen(ORIGIN + path, timeout=20) as response:
-            check(response.status == 200 and response.url == ORIGIN + path, path or "/")
-            return response.read().decode("utf-8-sig")
+        return fetch(ORIGIN + path)
     return (ROOT / (path or "index.html")).read_text(encoding="utf-8")
 
 
@@ -57,9 +93,13 @@ class Document(HTMLParser):
 def verify(live):
     check((ROOT / "CNAME").read_text().strip() == "www.codefy.in", "CNAME")
     check(read("robots.txt", live).strip() == read("robots.txt", False).strip(), "robots.txt")
-    sitemap = ElementTree.fromstring(read("sitemap.xml", live))
+    try:
+        sitemap = ElementTree.fromstring(read("sitemap.xml", live))
+    except ElementTree.ParseError as error:
+        raise SystemExit(f"Invalid sitemap.xml • {error}") from None
     urls = [e.text for e in sitemap.findall(".//{*}loc")]
     check(len(urls) == len(PAGES) and set(urls) == {ORIGIN + p for p in PAGES}, "sitemap")
+    print("OK sitemap.xml", len(urls), "URLs")
     seen = set()
     for path in sorted(PAGES):
         source = read(path, live)
@@ -92,17 +132,18 @@ def verify(live):
         if path in ("", "products/docfixer.html"):
             check(len({a["href"] for a in doc.all("a") if "docfixer.online/tools_" in a.get("href","")}) == 15, "tool links")
         if live:
-            check(doc.schema == Document(read(path, False)).schema, "published metadata on " + url)
+            # Local text reads normalise CRLF. Compare JSON values, not formatting.
+            expected = json.loads(Document(read(path, False)).schema)
+            if schema != expected:
+                changed = sorted(key for key in schema.keys() | expected.keys()
+                                 if key not in schema or key not in expected
+                                 or schema[key] != expected[key])
+                check(False, f"published metadata on {url} (changed fields: {', '.join(changed)})")
         print("OK", url)
     if live:
-        with urlopen("https://codefy.in/", timeout=20) as response:
-            check(response.url == ORIGIN, "apex redirect")
-        try:
-            urlopen(ORIGIN + "missing-codefy-release-check.html", timeout=20).close()
-        except HTTPError as error:
-            check(error.code == 404, "404 status")
-        else:
-            raise SystemExit("Unexpected success for missing URL")
+        fetch("https://codefy.in/", destination=ORIGIN)
+        fetch(ORIGIN + "missing-codefy-release-check.html", missing=True)
+        print("OK apex redirect and 404 response")
 
 
 if __name__ == "__main__":
