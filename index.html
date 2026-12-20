@@ -13,26 +13,72 @@
     <meta name="geo.region" content="IN">
     <meta name="geo.placename" content="India">
 
-    <!-- SEO Meta Tags -->
-    <title>Codefy - Grow Your Business with Digital Solutions</title>
-    <meta name="description"
-        content="Codefy helps businesses grow with modern web development, mobile apps, and digital solutions. Scale your business online with our trusted services in India.">
-    <meta name="keywords"
-        content="Codefy, business growth, web development, mobile apps, digital solutions, automation, ai, India">
+    <link rel="canonical" href="https://www.codefy.in/">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Website & App Development for Small Businesses | Codefy",
+      "url": "https://www.codefy.in/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.codefy.in/#website",
+        "name": "Codefy",
+        "url": "https://www.codefy.in/",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.codefy.in/#organization",
+          "name": "Codefy",
+          "url": "https://www.codefy.in/",
+          "logo": "https://www.codefy.in/assets/img/Codefyinpng.png"
+        }
+      },
+      "mentions": [
+        {
+          "@type": "WebApplication",
+          "name": "DocFixer",
+          "url": "https://docfixer.online/",
+          "publisher": {
+            "@id": "https://www.codefy.in/#organization"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Minty",
+          "url": "https://versabill-production.up.railway.app/",
+          "publisher": {
+            "@id": "https://www.codefy.in/#organization"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "name": "BCI Pvt. Ltd.",
+          "url": "https://www.wbcagro.com/",
+          "creator": {
+            "@id": "https://www.codefy.in/#organization"
+          }
+        }
+      ],
+      "description": "Explore websites and apps built by Codefy, see our work for BCI and compare website plans. Discover our own products, Minty and DocFixer."
+    }
+    </script>
+    <title>Website &amp; App Development for Small Businesses | Codefy</title>
+    <meta name="description" content="Explore websites and apps built by Codefy, see our work for BCI and compare website plans. Discover our own products, Minty and DocFixer.">
     <meta name="author" content="Codefy Team">
-
-    <!-- Open Graph (for social media previews) -->
-    <meta property="og:title" content="Codefy - Grow Your Business with Us">
-    <meta property="og:description" content="We provide digital solutions to help your business grow online.">
-    <meta property="og:image" content="https://codefy.in/assets/img/Codefyin.jpg">
-    <meta property="og:url" content="https://codefy.in">
+    <meta property="og:title" content="Website &amp; App Development for Small Businesses | Codefy">
+    <meta property="og:description" content="Explore websites and apps built by Codefy, see our work for BCI and compare website plans. Discover our own products, Minty and DocFixer.">
+    <meta property="og:image" content="https://www.codefy.in/assets/img/share/index.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Website &amp; App Development for Small Businesses | Codefy">
+    <meta property="og:url" content="https://www.codefy.in/">
+    <meta property="og:site_name" content="Codefy">
     <meta property="og:type" content="website">
-
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Codefy - Grow Your Business with Us">
-    <meta name="twitter:description" content="Grow your business with our digital solutions.">
-    <meta name="twitter:image" content="https://codefy.in/assets/img/Codefyin.jpg">
+    <meta name="twitter:title" content="Website &amp; App Development for Small Businesses | Codefy">
+    <meta name="twitter:description" content="Explore websites and apps built by Codefy, see our work for BCI and compare website plans. Discover our own products, Minty and DocFixer.">
+    <meta name="twitter:image" content="https://www.codefy.in/assets/img/share/index.jpg">
+    <meta name="twitter:image:alt" content="Website &amp; App Development for Small Businesses | Codefy">
 
     <!-- Favicon - Multiple sizes for better SEO and Google Search -->
     <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon02.png">
@@ -43,19 +89,21 @@
     <link rel="shortcut icon" href="assets/img/favicon02.png">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/icons.css">
+    <link rel="stylesheet" href="assets/css/codefy-icons.css">
     <link rel="stylesheet" href="assets/css/animate.css">
     <link rel="stylesheet" href="assets/css/slick.css">
     <link rel="stylesheet" href="assets/css/magnific-popup.css">
     <link rel="stylesheet" href="assets/css/metismenu.css">
-    <link rel="stylesheet" href="assets/css/nice-select2.css">
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=codefy6">
+    <link rel="preload" as="image" href="assets/img/home1/slide1-sm.webp" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/img/home1/slide1.webp" media="(min-width: 768px)" fetchpriority="high">
 </head>
 
 <body class="body-wrapper">
     <!-- preloader -->
-    <div id="preloader" class="preloader">
+    <a class="visually-hidden-focusable skip-content" href="#main">Skip to content</a>
+    <div id="preloader" class="preloader" aria-hidden="true">
         <div class="animation-preloader">
             <div class="spinner">
             </div>
@@ -111,22 +159,30 @@
         </div>
     </div>
 
-    <div class="top-bar-wrapper d-none d-sm-block">
+    <script>
+        // Show the loader only after registering its independent exit.
+        (function (loader) {
+            if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            function finish() { loader.classList.add('loaded'); }
+            document.addEventListener('DOMContentLoaded', finish, {once:true});
+            setTimeout(finish, 1200);
+            loader.classList.add('loading');
+        })(document.getElementById('preloader'));
+    </script>
+    <div role="region" aria-label="Contact and social links" class="top-bar-wrapper d-none d-sm-block">
         <div class="container d-flex justify-content-between align-items-center">
             <div class="top-left">
-                <i class="fas fa-phone"></i><a href="tel:918967945466" style="margin-right: 5px;">+91
-                    9832399343</a><span><a href="tel:917679113359">/ +91 7679113359</a></span>
+                <i class="fas fa-phone"></i><a href="tel:+919832399343" style="margin-right: 5px;">+91
+                    9832399343</a><span><a href="tel:+917679113359">/ +91 7679113359</a></span>
                 <i class="fas fa-envelope"></i><a href="mailto:codefywork@gmail.com">codefywork@gmail.com</a>
-                <i class="fas fa-map-marker-alt"></i><a href="#">Kolkata , India</a>
+                <i class="fas fa-map-marker-alt"></i><a href="contact.html">India</a>
             </div>
             <div class="top-right d-none d-md-block">
                 <div class="social-pages">
-                    <a href="https://www.facebook.com/share/19SGD8LQ9P/" target="_blank"><i
+                    <a aria-label="Codefy on Facebook" href="https://www.facebook.com/share/19SGD8LQ9P/" target="_blank" rel="noopener noreferrer"><i
                             class="fab fa-facebook"></i></a>
-                    <a href="https://www.instagram.com/codefy_03?igsh=bHlvam9jdDdkaDFt" target="_blank"><i
+                    <a aria-label="Codefy on Instagram" href="https://www.instagram.com/codefy_03/" target="_blank" rel="noopener noreferrer"><i
                             class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-twitter" aria-hidden="true"></i></a>
-                    <a href="#"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
@@ -137,8 +193,8 @@
             <div class="row align-items-center justify-content-between">
                 <div class="col-lg-3 col-sm-5 col-md-4 col-6 pr-lg-5">
                     <div class="logo">
-                        <a href="index.html">
-                            <img src="assets/img/Codefyinpng.png" style="width: 55%;" alt="Inovit">
+                        <a href="/">
+                            <img width="867" height="463" src="assets/img/Codefyinpng.png" style="width: 55%;" alt="Codefy home">
                         </a>
                     </div>
                 </div>
@@ -146,13 +202,15 @@
                     <div class="menu-wrap">
                         <div class="main-menu text-left">
                             <ul>
-                                <li><a href="index.html">Home </a>
+                                <li><a href="/">Home </a>
 
                                 </li>
                                 <li><a href="about.html">About</a> </li>
-                                <li><a href="services.html">services </a>
+                                <li><a href="services.html">Services</a>
 
                                 </li>
+                                <li><a href="#products">Products</a></li>
+                                <li><a href="#projects">Projects</a></li>
                                 <li><a href="pricing.html">Pricing</a>
 
                                 </li>
@@ -162,30 +220,32 @@
                         </div>
                     </div>
                     <!-- Button Box -->
-                    <a class="btn-style-one btn-item" href="contact.html">
+                    <a class="btn-style-one btn-item" href="contact.html#quote">
                         <div class="btn-wrap">
                             <span class="text-one">Discover More </span>
-                            <span class="text-two">Discover More </span>
+                            <span class="text-two" aria-hidden="true">Discover More </span>
                         </div>
                     </a>
                 </div>
                 <div class="d-block d-lg-none col-sm-1 col-md-8 col-6">
                     <div class="mobile-nav-wrap">
-                        <div id="hamburger"><i class="fal fa-bars"></i></div>
+                        <button id="hamburger" type="button" aria-label="Open navigation" aria-controls="nav-drawer" aria-expanded="false"><i class="fal fa-bars" aria-hidden="true"></i></button>
                         <!-- mobile menu - responsive menu  -->
-                        <div class="mobile-nav">
-                            <button type="button" class="close-nav">
+                        <div class="mobile-nav" id="nav-drawer">
+                            <button type="button" class="close-nav" aria-label="Close navigation">
                                 <i class="fal fa-times-circle"></i>
                             </button>
                             <nav class="sidebar-nav">
                                 <ul class="metismenu" id="mobile-menu">
-                                    <li><a class="has-arrow" href="index.html">Homes</a>
+                                    <li><a href="/">Home</a>
 
                                     </li>
-                                    <li><a href="about.html">about</a></li>
-                                    <li><a href="services.html">services</a></li>
+                                    <li><a href="about.html">About</a></li>
+                                    <li><a href="services.html">Services</a></li>
 
 
+                                    <li><a href="#products">Products</a></li>
+                                    <li><a href="#projects">Projects</a></li>
                                     <li><a href="pricing.html">Pricing</a></li>
                                     <li><a href="contact.html">Contact</a></li>
                                 </ul>
@@ -198,7 +258,7 @@
                                         <i class="fal fa-envelope"></i>
                                     </div>
                                     <div class="text">
-                                        <h5>Send us mail</h5>
+                                        <strong class="h5">Send us mail</strong>
                                         <span>codefywork@gmail.com</span>
                                     </div>
                                 </div>
@@ -207,18 +267,18 @@
                                         <i class="fal fa-phone-volume"></i>
                                     </div>
                                     <div class="text">
-                                        <h5>Phone Number</h5>
+                                        <strong class="h5">Phone Number</strong>
                                         <span>+91 9832399343</span>
                                         <div><span>+91 7679113359</span></div>
 
                                     </div>
                                 </div>
                                 <!-- Button Box -->
-                                <a class="btn-style-two btn-item" href="contact.html">
+                                <a class="btn-style-two btn-item" href="contact.html#quote">
                                     <div class="btn-wrap">
                                         <span class="text-one">Free Consulting <i
                                                 class="fa-solid fa-arrow-right fa-fw"></i></span>
-                                        <span class="text-two">Free Consulting <i
+                                        <span class="text-two" aria-hidden="true">Free Consulting <i
                                                 class="fa-solid fa-arrow-right fa-fw"></i></span>
                                     </div>
                                 </a>
@@ -230,51 +290,58 @@
             </div>
         </div>
     </header>
+    <nav class="fallback-nav" aria-label="Quick links">
+        <a href="/">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
+        <a href="/#products">Products</a><a href="/#projects">Projects</a>
+        <a href="pricing.html">Pricing</a><a href="contact.html">Contact</a>
+    </nav>
+    <main id="main">
 
 
     <div class="whatsapp">
-        <a href="https://wa.me/919832399343" target="_blank">
-            <img src="assets/img/whatsapp.png" alt="WhatsApp">
+        <a href="https://wa.me/919832399343" target="_blank" rel="noopener noreferrer">
+            <img width="150" height="150" src="assets/img/whatsapp.png" alt="WhatsApp">
         </a>
     </div>
 
 
 
     <section class="hero-wrapper hero-1 text-center text-md-start">
+        <h1 class="visually-hidden">Website and app development for small businesses by Codefy</h2>
         <div class="hero-slider-active">
             <div class="single-slide">
-                <div class="slide-bg bg-cover wow zoomIn" style="background-image: url('assets/img/home1/slide1.jpg');">
+                <div class="slide-bg bg-cover wow zoomIn slide-1">
                 </div>
                 <div class="banner-shape">
-                    <img src="assets/img/banner-shape.png" alt="shape">
+                    <img width="350" height="200" src="assets/img/banner-shape.png" alt="">
                 </div>
                 <div class="container">
                     <div class="row">
                         <div class="col-12 col-xxl-8 col-lg-9 col-sm-10">
                             <div class="hero-contents pe-lg-3">
-                                <img class="animated banner-shape-dots" data-animation-in="fadeInLeft"
-                                    data-delay-in="0.1" src="assets/img/banner-shape-dots.png" alt="dots">
-                                <h6 class="animated" data-animation-in="fadeInDown">"Crafting Digital Experiences that
-                                    Inspire"</h6>
-                                <h1 class="fs-lg animated" data-animation-in="fadeInRight" data-delay-in="0.1">Get
-                                    Innovative Class<br>IT Web Solutions </h1>
+                                <img width="160" height="160" class="animated banner-shape-dots" data-animation-in="fadeInLeft"
+                                    data-delay-in="0.1" src="assets/img/banner-shape-dots.png" alt="">
+                                <span class="hero-intro animated" data-animation-in="fadeInDown">"Crafting Digital Experiences that
+                                    Inspire"</span>
+                                <h2 class="fs-lg animated" data-animation-in="fadeInRight" data-delay-in="0.1">Get
+                                    Innovative Class<br>IT Web Solutions </h2>
                                 <p class="pe-lg-5 mb-4 animated" data-animation-in="fadeInRight" data-delay-in="0.3">"At
                                     Codefy, we bring ideas to life with powerful web solutions, IT services, and
                                     creative designs tailored for your business growth."</p>
                                 <!-- Button Box -->
-                                <a class="btn-style-one btn-item me-sm-4 mt-4 animated" href="contact.html"
+                                <a class="btn-style-one btn-item me-sm-4 mt-4 animated" href="contact.html#quote"
                                     data-animation-in="fadeInUp" data-delay-in="2">
                                     <div class="btn-wrap">
                                         <span class="text-one">Discover More </span>
-                                        <span class="text-two">Discover More </span>
+                                        <span class="text-two" aria-hidden="true">Discover More </span>
                                     </div>
                                 </a>
                                 <!-- Button Box -->
-                                <a class="btn-style-one-black btn-item me-sm-4 mt-4 animated" href="contact.html"
+                                <a class="btn-style-one-black btn-item me-sm-4 mt-4 animated" href="pricing.html"
                                     data-animation-in="fadeInUp" data-delay-in="2">
                                     <div class="btn-wrap">
-                                        <span class="text-one">Learn More </span>
-                                        <span class="text-two">Learn More </span>
+                                        <span class="text-one">View plans </span>
+                                        <span class="text-two" aria-hidden="true">View plans </span>
                                     </div>
                                 </a>
                             </div>
@@ -283,37 +350,37 @@
                 </div>
             </div>
             <div class="single-slide">
-                <div class="slide-bg bg-cover wow zoomIn" style="background-image: url('assets/img/home1/slide2.jpg');">
+                <div class="slide-bg bg-cover wow zoomIn slide-2">
                 </div>
                 <div class="banner-shape">
-                    <img src="assets/img/banner-shape.png" alt="shape">
+                    <img width="350" height="200" src="assets/img/banner-shape.png" alt="">
                 </div>
                 <div class="container">
                     <div class="row">
                         <div class="col-12 col-xxl-8 col-lg-9 col-sm-10">
                             <div class="hero-contents pe-lg-3">
-                                <img class="animated banner-shape-dots" data-animation-in="fadeInLeft"
-                                    data-delay-in="0.1" src="assets/img/banner-shape-dots.png" alt="dots">
-                                <h6 class="animated" data-animation-in="fadeInDown">Our Systems gives IT systems</h6>
-                                <h1 class="fs-lg animated" data-animation-in="fadeInRight" data-delay-in="0.1">Your
-                                    creative digital <br>solutions with us</h1>
+                                <img width="160" height="160" class="animated banner-shape-dots" data-animation-in="fadeInLeft"
+                                    data-delay-in="0.1" src="assets/img/banner-shape-dots.png" alt="">
+                                <span class="hero-intro animated" data-animation-in="fadeInDown">Our Systems gives IT systems</span>
+                                <h2 class="fs-lg animated" data-animation-in="fadeInRight" data-delay-in="0.1">Your
+                                    creative digital <br>solutions with us</h2>
                                 <p class="pe-lg-5 mb-4 animated" data-animation-in="fadeInRight" data-delay-in="0.3">We
                                     At Codefy, we bring ideas to life with powerful web solutions, IT services, and
                                     creative designs tailored for your business growth.</p>
                                 <!-- Button Box -->
-                                <a class="btn-style-one btn-item me-sm-4 mt-4 animated" href="contact.html"
+                                <a class="btn-style-one btn-item me-sm-4 mt-4 animated" href="contact.html#quote"
                                     data-animation-in="fadeInUp" data-delay-in="2">
                                     <div class="btn-wrap">
                                         <span class="text-one">Discover More </span>
-                                        <span class="text-two">Discover More </span>
+                                        <span class="text-two" aria-hidden="true">Discover More </span>
                                     </div>
                                 </a>
                                 <!-- Button Box -->
-                                <a class="btn-style-one-black btn-item me-sm-4 mt-4 animated" href="contact.html"
+                                <a class="btn-style-one-black btn-item me-sm-4 mt-4 animated" href="pricing.html"
                                     data-animation-in="fadeInUp" data-delay-in="2">
                                     <div class="btn-wrap">
-                                        <span class="text-one">Learn More </span>
-                                        <span class="text-two">Learn More </span>
+                                        <span class="text-one">View plans </span>
+                                        <span class="text-two" aria-hidden="true">View plans </span>
                                     </div>
                                 </a>
                             </div>
@@ -322,37 +389,37 @@
                 </div>
             </div>
             <div class="single-slide">
-                <div class="slide-bg bg-cover wow zoomIn" style="background-image: url('assets/img/home1/slide3.jpg');">
+                <div class="slide-bg bg-cover wow zoomIn slide-3">
                 </div>
                 <div class="banner-shape">
-                    <img src="assets/img/banner-shape.png" alt="shape">
+                    <img width="350" height="200" src="assets/img/banner-shape.png" alt="">
                 </div>
                 <div class="container">
                     <div class="row">
                         <div class="col-12 col-xxl-8 col-lg-9 col-sm-10">
                             <div class="hero-contents pe-lg-3">
-                                <img class="animated banner-shape-dots" data-animation-in="fadeInLeft"
-                                    data-delay-in="0.1" src="assets/img/banner-shape-dots.png" alt="dots">
-                                <h6 class="animated" data-animation-in="fadeInDown">Problem work best deals</h6>
-                                <h1 class="fs-lg animated" data-animation-in="fadeInRight" data-delay-in="0.1">We are
-                                    successfully operative working</h1>
+                                <img width="160" height="160" class="animated banner-shape-dots" data-animation-in="fadeInLeft"
+                                    data-delay-in="0.1" src="assets/img/banner-shape-dots.png" alt="">
+                                <span class="hero-intro animated" data-animation-in="fadeInDown">Problem work best deals</span>
+                                <h2 class="fs-lg animated" data-animation-in="fadeInRight" data-delay-in="0.1">We are
+                                    successfully operative working</h2>
                                 <p class="pe-lg-5 mb-4 animated" data-animation-in="fadeInRight" data-delay-in="0.3">We
                                     At Codefy, we bring ideas to life with powerful web solutions, IT services, and
                                     creative designs tailored for your business growth</p>
                                 <!-- Button Box -->
-                                <a class="btn-style-one btn-item me-sm-4 mt-4 animated" href="contact.html"
+                                <a class="btn-style-one btn-item me-sm-4 mt-4 animated" href="contact.html#quote"
                                     data-animation-in="fadeInUp" data-delay-in="2">
                                     <div class="btn-wrap">
                                         <span class="text-one">Discover More </span>
-                                        <span class="text-two">Discover More </span>
+                                        <span class="text-two" aria-hidden="true">Discover More </span>
                                     </div>
                                 </a>
                                 <!-- Button Box -->
-                                <a class="btn-style-one-black btn-item me-sm-4 mt-4 animated" href="contact.html"
+                                <a class="btn-style-one-black btn-item me-sm-4 mt-4 animated" href="pricing.html"
                                     data-animation-in="fadeInUp" data-delay-in="2">
                                     <div class="btn-wrap">
-                                        <span class="text-one">Learn More </span>
-                                        <span class="text-two">Learn More </span>
+                                        <span class="text-one">View plans </span>
+                                        <span class="text-two" aria-hidden="true">View plans </span>
                                     </div>
                                 </a>
                             </div>
@@ -371,61 +438,62 @@
     </section>
 
     <section class="our-service-wrapper bg-cover section-padding"
-        style="background-image: url('assets/img/section-bg-home-2.png')">
+        style="background-image: url('assets/img/section-bg-home-2.webp')">
         <div class="container">
             <div class="col-12 col-xl-6 offset-xl-3 text-center">
                 <div class="section-title section-title-center">
                     <span>// Our Feature</span>
                     <h2>We help you to <span class="short-word">grow</span> your business</h2>
+                        <p class="service-intro">We build websites and apps for small businesses. See how BCI brings two lines of business together online, or explore the software we build for cafés, shops and everyday document work.</p>
                 </div>
             </div>
             <div class="row ps-xl-5 pe-xl-5">
                 <div class="col-xl-4 col-md-6 col-12">
                     <div class="single-service-box" style="background-image: url('assets/img/feature-box-shape.png')">
                         <div class="icon">
-                            <img src="assets/img/icons/coding.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/coding.png" alt="">
                         </div>
                         <div class="icon-white">
-                            <img src="assets/img/icons/coding-black.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/coding-black.png" alt="">
                         </div>
-                        <h4><a href="services-details.html">Smart & Scalable Solutions</a></h4>
+                        <h3 class="h4"><a href="website-development.html">Smart & Scalable Solutions</a></h3>
                         <p>"We design websites, apps, and IT solutions that grow with your business. Whether you’re a
                             startup or an enterprise, our technology adapts to your needs and ensures long-term
                             scalability."
                         </p>
-                        <a href="services-details.html" class="read-more-link"><i
+                        <a href="website-development.html" aria-label="Website development" class="read-more-link"><i
                                 class="fas fa-chevron-double-right"></i></a>
                     </div>
                 </div>
                 <div class="col-xl-4 col-md-6 col-12">
                     <div class="single-service-box" style="background-image: url('assets/img/feature-box-shape.png')">
                         <div class="icon">
-                            <img src="assets/img/icons/solutions.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/solutions.png" alt="">
                         </div>
                         <div class="icon-white">
-                            <img src="assets/img/icons/solutions-black.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/solutions-black.png" alt="">
                         </div>
-                        <h4><a href="services-details.html">Creative Design that Connects</a></h4>
+                        <h3 class="h4"><a href="services.html#graphic-design">Creative Design that Connects</a></h3>
                         <p>"Our Creative design team blends creativity with strategy to deliver graphics, branding, and
                             user interfaces that truly connect with your audience and strengthen your brand identity."
                         </p>
-                        <a href="services-details.html" class="read-more-link"><i
+                        <a href="services.html#graphic-design" aria-label="Graphic design" class="read-more-link"><i
                                 class="fas fa-chevron-double-right"></i></a>
                     </div>
                 </div>
                 <div class="col-xl-4 col-md-6 col-12">
                     <div class="single-service-box" style="background-image: url('assets/img/feature-box-shape.png')">
                         <div class="icon">
-                            <img src="assets/img/icons/ux-design.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/ux-design.png" alt="">
                         </div>
                         <div class="icon-white">
-                            <img src="assets/img/icons/ux-design-black.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/ux-design-black.png" alt="">
                         </div>
-                        <h4><a href="services-details.html">Reliable Support & Maintenance</a></h4>
+                        <h3 class="h4"><a href="services.html#it-services">Reliable Support & Maintenance</a></h3>
                         <p>“We don’t just build—we stand by your side. From troubleshooting to updates, our dedicated
                             support team ensures your digital presence always runs smoothly and securely.”
                         </p>
-                        <a href="services-details.html" class="read-more-link"><i
+                        <a href="services.html#it-services" aria-label="IT support" class="read-more-link"><i
                                 class="fas fa-chevron-double-right"></i></a>
                     </div>
                 </div>
@@ -440,13 +508,13 @@
                     <div class="about-images-video-popup mb-5 mb-md-0">
                         <div class="shape-down fun-fact-bar-2 about-dot-shape wow fadeInDown">
                             <!-- <div class="year-img-2">
-                                <img src="assets/img/icons/award.png" alt="">
+                                <img width="64" height="64" src="assets/img/icons/award.png" alt="">
                                 <h3>25+</h3>
                             </div>
                             <p>Years Of Experience</p> -->
                         </div>
-                        <img src="assets/img/home1/about-1.png" alt="">
-                        <img class="about-img-bottom" src="assets/img/home1/about2.png" alt="">
+                        <img decoding="async" loading="lazy" width="600" height="434" src="assets/img/home1/about-1.webp" alt="">
+                        <img decoding="async" loading="lazy" width="380" height="301" class="about-img-bottom" src="assets/img/home1/about2.webp" alt="">
 
                     </div>
                 </div>
@@ -462,7 +530,7 @@
                     <div class="row">
                         <div class="col-md-6 col-sm-6">
                             <div class="info-icon-item">
-                                <span class="icon"><img src="assets/img/icons/experiance.png" alt=""></span>
+                                <span class="icon"><img width="72" height="72" src="assets/img/icons/experiance.png" alt=""></span>
                                 <h3>Mission Statement</h3>
                                 <p>To empower businesses with innovative, reliable, and cost-effective digital
                                     solutions.</p>
@@ -470,7 +538,7 @@
                         </div>
                         <div class="col-md-6 col-sm-6">
                             <div class="info-icon-item">
-                                <span class="icon"><img src="assets/img/icons/settings.png" alt=""></span>
+                                <span class="icon"><img width="72" height="72" src="assets/img/icons/settings.png" alt=""></span>
                                 <h3>Vision:</h3>
                                 <p>To be a trusted global partner in web development, IT solutions, and design
                                     innovation.</p>
@@ -481,7 +549,7 @@
                     <a class="btn-mt btn-style-one btn-item" href="about.html">
                         <div class="btn-wrap">
                             <span class="text-one">Discover More </span>
-                            <span class="text-two">Discover More </span>
+                            <span class="text-two" aria-hidden="true">Discover More </span>
                         </div>
                     </a>
                 </div>
@@ -491,31 +559,31 @@
 
     <section class="faq-wrapper left-bg-overlay section-padding"
         style="background-image: url('assets/img/faq-shape-bg.png')">
-        <div class="shape-top"><img src="assets/img/faq-top-shape.png" alt=""></div>
-        <div class="shape-bottom"><img src="assets/img/faq-left-bottom-shape.png" alt=""></div>
+        <div class="shape-top"><img width="586" height="345" src="assets/img/faq-top-shape.png" alt=""></div>
+        <div class="shape-bottom"><img width="610" height="349" src="assets/img/faq-left-bottom-shape.png" alt=""></div>
         <div class="container">
             <div class="row">
                 <div class="col-xl-6 col-12 mb-5 mb-xl-0">
                     <div class="faq-img overlay-anim">
-                        <img src="assets/img/home1/faq.jpg" alt="">
+                        <img decoding="async" loading="lazy" width="720" height="700" src="assets/img/home1/faq.webp" alt="">
                     </div>
                 </div>
                 <div class="col-xl-6 col-12 ps-xl-5">
                     <div class="section-title section-title-faq">
                         <span class="faq-white-sub-title">// faq</span>
-                        <h2 class="faq-black-title">Frequntly Asked Questions</h2>
+                        <h2 class="faq-black-title">Frequently Asked Questions</h2>
                     </div>
 
                     <div class="faq-accordion">
                         <div class="accordion" id="accordion">
 
                             <div class="accordion-item">
-                                <h4 class="accordion-header">
+                                <h3 class="accordion-header">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                         data-bs-target="#faq1" aria-controls="faq1">
                                         How long does it take to build a website?
                                     </button>
-                                </h4>
+                                </h3>
                                 <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#accordion">
                                     <div class="accordion-body">
                                         The timeline depends on the project’s size and complexity. A basic website may
@@ -525,12 +593,12 @@
                             </div>
 
                             <div class="accordion-item">
-                                <h4 class="accordion-header">
+                                <h3 class="accordion-header">
                                     <button class="accordion-button" type="button" data-bs-toggle="collapse"
                                         data-bs-target="#faq2" aria-controls="faq2">
                                         Can you redesign or improve my existing website?
                                     </button>
-                                </h4>
+                                </h3>
                                 <div id="faq2" class="accordion-collapse collapse show" data-bs-parent="#accordion">
                                     <div class="accordion-body">
                                         Absolutely! We can redesign, update, or optimize your existing website to make
@@ -540,12 +608,12 @@
                             </div>
 
                             <div class="accordion-item">
-                                <h4 class="accordion-header">
+                                <h3 class="accordion-header">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                         data-bs-target="#faq3" aria-controls="faq3">
                                         What are your payment terms?
                                     </button>
-                                </h4>
+                                </h3>
                                 <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordion">
                                     <div class="accordion-body">
                                         We generally follow a milestone-based payment system:
@@ -559,12 +627,12 @@
                             </div>
 
                             <div class="accordion-item">
-                                <h4 class="accordion-header">
+                                <h3 class="accordion-header">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                         data-bs-target="#faq4" aria-controls="faq4">
                                         What if I need a custom solution not listed in your plans?
                                     </button>
-                                </h4>
+                                </h3>
                                 <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#accordion">
                                     <div class="accordion-body">
                                         No worries 👍 We also create tailor-made solutions. Share your requirements, and
@@ -581,25 +649,25 @@
     </section>
 
     <section class="best-services-wrapper home-1-service-bg section-padding"
-        style="background-image: url('assets/img/section-bg-home-2.png')">
+        style="background-image: url('assets/img/section-bg-home-2.webp')">
         <div class="container">
             <div class="col-12 col-xl-6 offset-xl-3 text-center">
                 <div class="section-title section-title-service">
                     <span>// Our Services</span>
-                    <h2>We use <span class="short-word">technology</span> lots activities</h2>
+                    <h2>Design, development &amp; <span class="short-word">IT support</span></h2>
                 </div>
             </div>
             <div class="row">
                 <div class="col-xl-4 col-md-6 col-12">
                     <div class="single-service-left-icon">
                         <div class="service-box-bg">
-                            <img src="assets/img/services/ser-box-bg-1.jpg" alt="">
+                            <img decoding="async" loading="lazy" width="360" height="255" src="assets/img/services/ser-box-bg-1.webp" alt="">
                         </div>
                         <div class="icon">
-                            <img src="assets/img/icons/desktop.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/desktop.png" alt="">
                         </div>
                         <div class="content">
-                            <h4><a href="services-details.html">Web Design</a></h4>
+                            <h3 class="h4"><a href="services.html#web-design">Web Design</a></h3>
                             <p>We craft modern, user-friendly web designs that look great and work seamlessly.</p>
                         </div>
 
@@ -608,13 +676,13 @@
                 <div class="col-xl-4 col-md-6 col-12">
                     <div class="single-service-left-icon">
                         <div class="service-box-bg">
-                            <img src="assets/img/services/ser-box-bg-2.jpg" alt="">
+                            <img decoding="async" loading="lazy" width="360" height="255" src="assets/img/services/ser-box-bg-2.webp" alt="">
                         </div>
                         <div class="icon">
-                            <img src="assets/img/icons/mobile.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/mobile.png" alt="">
                         </div>
                         <div class="content">
-                            <h4><a href="services-details.html">Web Development</a></h4>
+                            <h3 class="h4"><a href="website-development.html">Web Development</a></h3>
                             <p>We build fast, reliable, and scalable websites that drive your business forward.</p>
                         </div>
                     </div>
@@ -622,13 +690,13 @@
                 <div class="col-xl-4 col-md-6 col-12">
                     <div class="single-service-left-icon">
                         <div class="service-box-bg">
-                            <img src="assets/img/services/ser-box-bg-3.jpg" alt="">
+                            <img decoding="async" loading="lazy" width="360" height="255" src="assets/img/services/ser-box-bg-3.webp" alt="">
                         </div>
                         <div class="icon">
-                            <img src="assets/img/icons/ux.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/ux.png" alt="">
                         </div>
                         <div class="content">
-                            <h4><a href="services-details.html">UI/UX Design</a></h4>
+                            <h3 class="h4"><a href="services.html#ui-ux">UI/UX Design</a></h3>
                             <p>We design intuitive, user-friendly interfaces that deliver smooth digital experiences.
                             </p>
                         </div>
@@ -637,13 +705,13 @@
                 <div class="col-xl-4 col-md-6 col-12">
                     <div class="single-service-left-icon">
                         <div class="service-box-bg">
-                            <img src="assets/img/services/ser-box-bg-4.jpg" alt="">
+                            <img decoding="async" loading="lazy" width="360" height="255" src="assets/img/services/ser-box-bg-4.webp" alt="">
                         </div>
                         <div class="icon">
-                            <img src="assets/img/icons/qa.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/qa.png" alt="">
                         </div>
                         <div class="content">
-                            <h4><a href="services-details.html">Graphic Design</a></h4>
+                            <h3 class="h4"><a href="services.html#graphic-design">Graphic Design</a></h3>
                             <p>We create creative visuals, logos, and branding that make your business stand out.</p>
                         </div>
                     </div>
@@ -651,13 +719,13 @@
                 <div class="col-xl-4 col-md-6 col-12">
                     <div class="single-service-left-icon">
                         <div class="service-box-bg">
-                            <img src="assets/img/services/ser-box-bg-5.jpg" alt="">
+                            <img decoding="async" loading="lazy" width="360" height="255" src="assets/img/services/ser-box-bg-5.webp" alt="">
                         </div>
                         <div class="icon">
-                            <img src="assets/img/icons/stock.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/stock.png" alt="">
                         </div>
                         <div class="content">
-                            <h4><a href="services-details.html">IT Services</a></h4>
+                            <h3 class="h4"><a href="services.html#it-services">IT Services</a></h3>
                             <p>We provide reliable IT solutions, support, and maintenance to keep your business running
                                 smoothly.</p>
                         </div>
@@ -666,13 +734,13 @@
                 <div class="col-xl-4 col-md-6 col-12">
                     <div class="single-service-left-icon">
                         <div class="service-box-bg">
-                            <img src="assets/img/services/ser-box-bg-6.jpg" alt="">
+                            <img decoding="async" loading="lazy" width="360" height="255" src="assets/img/services/ser-box-bg-6.webp" alt="">
                         </div>
                         <div class="icon">
-                            <img src="assets/img/icons/web.png" alt="">
+                            <img width="72" height="72" src="assets/img/icons/web.png" alt="">
                         </div>
                         <div class="content">
-                            <h4><a href="services-details.html">Social Media Manage.</a></h4>
+                            <h3 class="h4"><a href="services.html#social-media">Social Media Management</a></h3>
                             <p>We manage your social media to boost engagement, build brand presence, and grow your
                                 audience.</p>
                         </div>
@@ -685,73 +753,211 @@
                     data-animation-in="fadeInRight" data-delay-in="0.9">
                     <div class="btn-wrap">
                         <span class="text-one">Explore All Services </span>
-                        <span class="text-two">Explore All Services </span>
+                        <span class="text-two" aria-hidden="true">Explore All Services </span>
                     </div>
                 </a>
             </div>
         </div>
     </section>
 
-    <section class="project-carousel-wrapper project-wrapper section-padding"
-        style="background-image: url('assets/img/feature-bg2.png')">
+    <section id="products" class="cf-showcase" aria-labelledby="products-heading">
         <div class="container">
-            <div class="row align-center">
-                <div class="col-md-8 col-xl-6 text-center text-md-start">
-                    <div class="section-title">
-                        <span>// Our Completed Projects</span>
-                        <h2>Improve the <span class="short-word">things</span> we create by IT</h2>
-                    </div>
-                </div>
-                <div class="col-md-4 col-xl-6">
-                    <div class="case-study-carousel-arrow text-md-end">
-                        <div class="project-carousel-nav-prev me-2"><i class="fal fa-arrow-left"></i></div>
-                        <div class="project-carousel-nav-next"><i class="fal fa-arrow-right"></i></div>
-                    </div>
+            <div class="col-12 col-xl-6 offset-xl-3 text-center">
+                <div class="section-title section-title-service">
+                    <span>// Our Products</span>
+                    <h2 id="products-heading">Built by <span class="short-word">Codefy</span></h2>
                 </div>
             </div>
+            <div class="cf-pair">
+                <article class="cf-product" id="docfixer">
+                    <a href="https://docfixer.online/" target="_blank" rel="noopener noreferrer" aria-label="Visit DocFixer">
+                        <img class="cf-product-art" src="assets/img/docfixer-showcase.svg" width="680" height="350" loading="lazy" decoding="async" alt="">
+                    </a>
+                    <div class="cf-product-copy">
+                        <span class="cf-category">15 free online tools</span>
+                        <h3><a href="products/docfixer.html">DocFixer</a></h3>
+                        <p>Prepare a document, share a file with a temporary code or sketch an idea with your team. Pick a tool to start.</p>
+                        <ul aria-label="DocFixer features">
+                            <li>
+                                <i class="far fa-file-pdf" aria-hidden="true"></i>
+                                <h4>PDF editing</h4>
+                                <div><a href="https://docfixer.online/tools_margepdf.html" target="_blank" rel="noopener noreferrer">Merge PDFs</a>
+                                    <a href="https://docfixer.online/tools_splitpdf.html" target="_blank" rel="noopener noreferrer">Split PDFs</a>
+                                    <a href="https://docfixer.online/tools_removepdfpage.html" target="_blank" rel="noopener noreferrer">Remove pages</a>
+                                    <a href="https://docfixer.online/tools_pdfcompress.html" target="_blank" rel="noopener noreferrer">Compress PDFs</a></div>
+                            </li>
+                            <li>
+                                <i class="far fa-images" aria-hidden="true"></i>
+                                <h4>Images &amp; conversion</h4>
+                                <div><a href="https://docfixer.online/tools_imagtopdf.html" target="_blank" rel="noopener noreferrer">JPG to PDF</a>
+                                    <a href="https://docfixer.online/tools_image.html" target="_blank" rel="noopener noreferrer">PDF to JPG</a>
+                                    <a href="https://docfixer.online/tools_imagecompress.html" target="_blank" rel="noopener noreferrer">Compress images</a>
+                                    <a href="https://docfixer.online/tools_watermark.html" target="_blank" rel="noopener noreferrer">Add watermarks</a></div>
+                            </li>
+                            <li>
+                                <i class="far fa-qrcode" aria-hidden="true"></i>
+                                <h4>Everyday utilities</h4>
+                                <div><a href="https://docfixer.online/tools_qrcode.html" target="_blank" rel="noopener noreferrer">QR code generator</a>
+                                    <a href="https://docfixer.online/tools_wordcounter.html" target="_blank" rel="noopener noreferrer">Word counter</a>
+                                    <a href="https://docfixer.online/tools_jsonformatter.html" target="_blank" rel="noopener noreferrer">JSON formatter</a>
+                                    <a href="https://docfixer.online/tools_filesharing.html" target="_blank" rel="noopener noreferrer">Secure file sharing</a></div>
+                            </li>
+                            <li>
+                                <i class="far fa-photo-video" aria-hidden="true"></i>
+                                <h4>Media &amp; collaboration</h4>
+                                <div><a href="https://docfixer.online/tools_audiotrim.html" target="_blank" rel="noopener noreferrer">Audio trimmer</a>
+                                    <a href="https://docfixer.online/tools_videotoaudio.html" target="_blank" rel="noopener noreferrer">Video to audio</a>
+                                    <a href="https://docfixer.online/tools_whiteboard.html" target="_blank" rel="noopener noreferrer">Digital whiteboard</a></div>
+                            </li>
+                        </ul>
+                        <div class="story-actions">
+                            <a class="btn-style-one btn-item cf-action" href="https://docfixer.online/tools.html" target="_blank" rel="noopener noreferrer">
+                            <span class="btn-wrap">
+                                <span class="text-one">Explore all 15 tools <i class="fal fa-arrow-right" aria-hidden="true"></i></span>
+                                <span class="text-two" aria-hidden="true">Explore all 15 tools <i class="fal fa-arrow-right"></i></span>
+                            </span>
+                        </a>
+                            <a href="products/docfixer.html" class="btn-style-one-black btn-item"><span class="btn-wrap"><span class="text-one">Find a tool</span><span class="text-two" aria-hidden="true">Find a tool</span></span></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="cf-product" id="minty">
+                    <a href="https://versabill-production.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Minty">
+                        <img class="cf-product-art" src="assets/img/minty-showcase.svg" width="680" height="350" loading="lazy" decoding="async" alt="">
+                    </a>
+                    <div class="cf-product-copy">
+                        <span class="cf-category">Billing &amp; point of sale</span>
+                        <h3><a href="products/minty.html">Minty</a></h3>
+                        <p>Run the counter, kitchen and stockroom together. Minty connects cafés, restaurants and shops across multiple outlets.</p>
+                        <ul aria-label="Minty features">
+                            <li>
+                                <i class="far fa-utensils" aria-hidden="true"></i>
+                                <h4>Orders &amp; kitchen</h4>
+                                <div>Manage dine-in, takeaway and delivery orders. Send kitchen order tickets (KOT) and track preparation.</div>
+                            </li>
+                            <li>
+                                <i class="far fa-boxes" aria-hidden="true"></i>
+                                <h4>Inventory &amp; stock</h4>
+                                <div>Record stock movements, check balances and transfer items between outlets. Sales update stock automatically.</div>
+                            </li>
+                            <li>
+                                <i class="far fa-file-invoice" aria-hidden="true"></i>
+                                <h4>GST &amp; item setup</h4>
+                                <div>Minty automatically detects likely HSN/SAC codes and suggests item images as you type. Review the GST rate and choose a photo.</div>
+                            </li>
+                            <li>
+                                <i class="far fa-users" aria-hidden="true"></i>
+                                <h4>Multi-tenant access</h4>
+                                <div>Keep businesses separate. Assign staff roles and outlet permissions, then review sales, invoices and payments by outlet.</div>
+                            </li>
+                        </ul>
+                        <div class="story-actions">
+                            <a class="btn-style-one btn-item cf-action" href="https://versabill-production.up.railway.app/" target="_blank" rel="noopener noreferrer">
+                            <span class="btn-wrap">
+                                <span class="text-one">Explore Minty <i class="fal fa-arrow-right" aria-hidden="true"></i></span>
+                                <span class="text-two" aria-hidden="true">Explore Minty <i class="fal fa-arrow-right"></i></span>
+                            </span>
+                        </a>
+                            <a href="products/minty.html" class="btn-style-one-black btn-item"><span class="btn-wrap"><span class="text-one">See how it works</span><span class="text-two" aria-hidden="true">See how it works</span></span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
 
-            <div class="project-showcase-carousel-active text-white">
-                <div class="single-project-card bg-cover" style="background-image: url('assets/img/project/1.jpg')">
-                    <a href="project-details.html" class="plus-link"><i class="fal fa-plus"></i></a>
-                    <div class="content">
-                        <h3>Brand Design</h3>
-                        <p>Design</p>
+    <section id="projects" class="cf-showcase" aria-labelledby="projects-heading">
+        <div class="container">
+            <div class="col-12 col-xl-6 offset-xl-3 text-center">
+                <div class="section-title section-title-service">
+                    <span>// Client work</span>
+                    <h2 id="projects-heading">Our completed <span class="short-word">projects</span></h2>
+                </div>
+            </div>
+            <div id="project-results" class="cf-portfolio">
+                <article class="cf-client web technology">
+                    <img class="cf-panorama" src="assets/img/fields-panorama.svg" width="800" height="450" alt="" loading="lazy" decoding="async">
+                    <div class="cf-client-copy">
+                        <span class="cf-category">Featured client project</span>
+                        <h3>BCI Pvt. Ltd.</h3>
+                        <p>Codefy built a single website where BCI’s customers can explore construction projects, browse agricultural products and request bulk quotes.</p>
+                        <div class="story-actions">
+                            <a class="btn-style-one btn-item cf-action" href="https://www.wbcagro.com/" target="_blank" rel="noopener noreferrer">
+                            <span class="btn-wrap">
+                                <span class="text-one">Visit wbcagro.com <i class="fal fa-arrow-right" aria-hidden="true"></i></span>
+                                <span class="text-two" aria-hidden="true">Visit wbcagro.com <i class="fal fa-arrow-right"></i></span>
+                            </span>
+                        </a>
+                            <a href="work/bci.html" class="btn-style-one-black btn-item"><span class="btn-wrap"><span class="text-one">Read case study</span><span class="text-two" aria-hidden="true">Read case study</span></span></a>
+                        </div>
+                    </div>
+                </article>
+                <div class="row align-items-center mt-5 mb-4">
+                    <div class="col-md-9 text-center text-md-start">
+                        <div class="section-title section-title-service">
+                            <h2 id="gallery-heading">More from our <span class="short-word">portfolio</span></h2>
+                        </div>
+                    </div>
+                    <div class="col-md-3 case-study-carousel-arrow text-center text-md-end">
+                        <button type="button" class="project-carousel-nav-prev me-2" aria-label="Previous project" aria-controls="work-gallery"><i class="fal fa-arrow-left" aria-hidden="true"></i></button>
+                        <button type="button" class="project-carousel-nav-next" aria-label="Next project" aria-controls="work-gallery"><i class="fal fa-arrow-right" aria-hidden="true"></i></button>
                     </div>
                 </div>
-                <div class="single-project-card bg-cover" style="background-image: url('assets/img/project/2.jpg')">
-                    <a href="project-details.html" class="plus-link"><i class="fal fa-plus"></i></a>
-                    <div class="content">
-                        <h3>Web Application</h3>
-                        <p>Development</p>
-                    </div>
-                </div>
-                <div class="single-project-card bg-cover" style="background-image: url('assets/img/project/3.jpg')">
-                    <a href="project-details.html" class="plus-link"><i class="fal fa-plus"></i></a>
-                    <div class="content">
-                        <h3>Online Shop</h3>
-                        <p>Shop</p>
-                    </div>
-                </div>
-                <div class="single-project-card bg-cover" style="background-image: url('assets/img/project/4.jpg')">
-                    <a href="project-details.html" class="plus-link"><i class="fal fa-plus"></i></a>
-                    <div class="content">
-                        <h3>Mobile Apps</h3>
-                        <p>Design</p>
-                    </div>
-                </div>
-                <div class="single-project-card bg-cover" style="background-image: url('assets/img/project/5.jpg')">
-                    <a href="project-details.html" class="plus-link"><i class="fal fa-plus"></i></a>
-                    <div class="content">
-                        <h3>Mobile Apps</h3>
-                        <p>Indesign</p>
-                    </div>
-                </div>
-                <div class="single-project-card bg-cover" style="background-image: url('assets/img/project/6.jpg')">
-                    <a href="project-details.html" class="plus-link"><i class="fal fa-plus"></i></a>
-                    <div class="content">
-                        <h3>Mobile Apps</h3>
-                        <p>Market</p>
-                    </div>
+                <div id="work-gallery" class="project-showcase-carousel-active" aria-labelledby="gallery-heading">
+                    <article class="single-project-card cf-work">
+                        <img src="assets/img/project/1.webp" width="767" height="512" loading="lazy" decoding="async" alt="">
+                        <a class="plus-link popup-link" href="assets/img/project/1.jpg" aria-label="Preview Brand Design — Visual identity"><i class="fal fa-plus" aria-hidden="true"></i></a>
+                        <div class="content">
+                            <span>Visual identity</span>
+                            <h3>Brand Design</h3>
+                            <p>Logos, type and colour choices that make a brand recognisable from a business card to a website.</p>
+                        </div>
+                    </article>
+                    <article class="single-project-card cf-work">
+                        <img src="assets/img/project/2.webp" width="767" height="512" loading="lazy" decoding="async" alt="">
+                        <a class="plus-link popup-link" href="assets/img/project/2.jpg" aria-label="Preview Web Application — Development"><i class="fal fa-plus" aria-hidden="true"></i></a>
+                        <div class="content">
+                            <span>Development</span>
+                            <h3>Web Application</h3>
+                            <p>A dashboard that brings records, filters and frequent tasks together so teams spend less time switching screens.</p>
+                        </div>
+                    </article>
+                    <article class="single-project-card cf-work">
+                        <img src="assets/img/project/3.webp" width="767" height="512" loading="lazy" decoding="async" alt="">
+                        <a class="plus-link popup-link" href="assets/img/project/3.jpg" aria-label="Preview Online Shop — E-commerce"><i class="fal fa-plus" aria-hidden="true"></i></a>
+                        <div class="content">
+                            <span>E-commerce</span>
+                            <h3>Online Shop</h3>
+                            <p>From browsing the catalogue to reviewing the cart, shoppers can compare options and check out on a phone.</p>
+                        </div>
+                    </article>
+                    <article class="single-project-card cf-work">
+                        <img src="assets/img/project/4.webp" width="767" height="512" loading="lazy" decoding="async" alt="">
+                        <a class="plus-link popup-link" href="assets/img/project/4.jpg" aria-label="Preview Mobile App UI — Interface design"><i class="fal fa-plus" aria-hidden="true"></i></a>
+                        <div class="content">
+                            <span>Interface design</span>
+                            <h3>Mobile App UI</h3>
+                            <p>Thumb-friendly menus and clear first steps help new users find their way around a small screen.</p>
+                        </div>
+                    </article>
+                    <article class="single-project-card cf-work">
+                        <img src="assets/img/project/5.webp" width="767" height="512" loading="lazy" decoding="async" alt="">
+                        <a class="plus-link popup-link" href="assets/img/project/5.jpg" aria-label="Preview Mobile Design System — Layout design"><i class="fal fa-plus" aria-hidden="true"></i></a>
+                        <div class="content">
+                            <span>Layout design</span>
+                            <h3>Mobile Design System</h3>
+                            <p>A shared set of type styles, buttons and form layouts keeps screens consistent across device sizes.</p>
+                        </div>
+                    </article>
+                    <article class="single-project-card cf-work">
+                        <img src="assets/img/project/6.webp" width="767" height="512" loading="lazy" decoding="async" alt="">
+                        <a class="plus-link popup-link" href="assets/img/project/6.jpg" aria-label="Preview Mobile Marketplace — Shopping app"><i class="fal fa-plus" aria-hidden="true"></i></a>
+                        <div class="content">
+                            <span>Shopping app</span>
+                            <h3>Mobile Marketplace</h3>
+                            <p>Search, product comparisons and saved items help shoppers pick up where they left off.</p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </div>
@@ -766,7 +972,7 @@
     </section>
 
     <section class="testimonial-carousel-wrapper section-padding"
-        style="background-image: url('assets/img/home1/testi-bg.jpg')">
+        data-background="assets/img/home1/testi-bg.webp">
         <div class="container testi-pt">
             <div class="col-12 col-xl-8 offset-xl-2 text-center testi-title-padding">
                 <div class="section-title">
@@ -788,7 +994,7 @@
                             <i class="fas fa-star"></i>
                             <i class="fas fa-star"></i>
                         </div>
-                        <h4>Mirza Asif Iqbal</h4>
+                        <h3 class="h4">Mirza Asif Iqbal</h3>
                         <span>Business Owner</span>
                     </div>
                 </div>
@@ -804,7 +1010,7 @@
                             <i class="fas fa-star"></i>
                             <i class="fas fa-star"></i>
                         </div>
-                        <h4>Priya Sharma</h4>
+                        <h3 class="h4">Priya Sharma</h3>
                         <span>IT Manager</span>
                     </div>
                 </div>
@@ -820,7 +1026,7 @@
                             <i class="fas fa-star"></i>
                             <i class="fas fa-star"></i>
                         </div>
-                        <h4>Rahul Mehta</h4>
+                        <h3 class="h4">Rahul Mehta</h3>
                         <span>Business Owner</span>
                     </div>
                 </div>
@@ -836,7 +1042,7 @@
                             <i class="fas fa-star"></i>
                             <i class="fas fa-star"></i>
                         </div>
-                        <h4>Aditi Verma</h4>
+                        <h3 class="h4">Aditi Verma</h3>
                         <span>Freelancer</span>
                     </div>
                 </div>
@@ -856,18 +1062,18 @@
             <div class="row">
                 <div class="col-md-6 col-xl-4">
                     <div class="single-team-member text-white bg-cover"
-                        style="background-image: url('assets/img/Team01.jpg')">
+                        data-background="assets/img/Team01.jpg">
                         <div class="member-info">
-                            <h4><a href="team-details.html">Chandan Das</a></h4>
+                            <h3 class="h4"><a href="team-details.html">Chandan Das</a></h3>
                             <p>Founder & CEO</p>
                             <div class="social-links">
-                                <a href="https://chandan404c.github.io/chandanPorfolio/index.html" target="_blank"><i
+                                <a href="https://chandan404c.github.io/chandanPorfolio/index.html" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-facebook-f"></i></a>
-                                <a href="https://chandan404c.github.io/chandanPorfolio/index.html" target="_blank"><i
+                                <a href="https://chandan404c.github.io/chandanPorfolio/index.html" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-twitter"></i></a>
-                                <a href="https://chandan404c.github.io/chandanPorfolio/index.html" target="_blank"><i
+                                <a href="https://chandan404c.github.io/chandanPorfolio/index.html" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-instagram"></i></a>
-                                <a href="https://chandan404c.github.io/chandanPorfolio/index.html" target="_blank"><i
+                                <a href="https://chandan404c.github.io/chandanPorfolio/index.html" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-linkedin"></i></a>
                             </div>
                         </div>
@@ -875,18 +1081,18 @@
                 </div>
                 <div class="col-md-6 col-xl-4">
                     <div class="single-team-member text-white bg-cover"
-                        style="background-image: url('assets/img/Team05.jpg')">
+                        data-background="assets/img/Team05.jpg">
                         <div class="member-info">
-                            <h4><a href="team-details.html">Joyabrata Mandal</a></h4>
+                            <h3 class="h4"><a href="team-details.html">Joyabrata Mandal</a></h3>
                             <p>CO-Founder & CTO</p>
                             <div class="social-links">
-                                <a href="https://joyabrata04.github.io/my-portfolio/" target="_blank"><i
+                                <a href="https://joyabrata04.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-facebook-f"></i></a>
-                                <a href="https://joyabrata04.github.io/my-portfolio/" target="_blank"><i
+                                <a href="https://joyabrata04.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-twitter"></i></a>
-                                <a href="https://joyabrata04.github.io/my-portfolio/" target="_blank"><i
+                                <a href="https://joyabrata04.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-instagram"></i></a>
-                                <a href="https://joyabrata04.github.io/my-portfolio/" target="_blank"><i
+                                <a href="https://joyabrata04.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-linkedin"></i></a>
                             </div>
                         </div>
@@ -894,15 +1100,12 @@
                 </div>
                 <div class="col-md-6 col-xl-4">
                     <div class="single-team-member  text-white bg-cover"
-                        style="background-image: url('assets/img/Team02.jpg')">
+                        data-background="assets/img/Team02.jpg">
                         <div class="member-info">
-                            <h4><a href="team-details.html">Joy Mondal</a></h4>
+                            <h3 class="h4"><a href="team-details.html">Joy Mondal</a></h3>
                             <p>CO-Founder & COO</p>
                             <div class="social-links">
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a aria-label="Codefy on Instagram" href="https://www.instagram.com/codefy_03/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
                             </div>
                         </div>
                     </div>
@@ -915,7 +1118,7 @@
 
     <section class="cta-banner-wrapper">
         <div class="container">
-            <div class="cta-banner-box bg-cover" style="background-image: url('assets/img/cta-banner-bg.jpg')">
+            <div class="cta-banner-box bg-cover" data-background="assets/img/cta-banner-bg.webp">
                 <div class="row align-center">
                     <div class="col-xl-7 text-center text-xl-start offset-xl-1 offset-xl-1">
                         <div class="section-title cta-section-title mb-0">
@@ -925,11 +1128,11 @@
                     </div>
                     <div class="col-xl-4 mt-4 mt-xl-0 text-center">
                         <!-- Button Box -->
-                        <a class="btn-style-one btn-item" href="contact.html">
+                        <a class="btn-style-one btn-item" href="contact.html#quote">
                             <div class="btn-wrap">
                                 <span class="text-one">Project With Us <i
                                         class="fa-solid fa-arrow-right fa-fw"></i></span>
-                                <span class="text-two">Project With Us <i
+                                <span class="text-two" aria-hidden="true">Project With Us <i
                                         class="fa-solid fa-arrow-right fa-fw"></i></span>
                             </div>
                         </a>
@@ -939,14 +1142,15 @@
         </div>
     </section>
 
+    </main>
     <footer class="footer-1 footer-wrap">
         <div class="footer-widgets-wrapper bg-cover" style="background-image: url('assets/img/footer-shape.png')">
             <div class="container">
                 <div class="row">
                     <div class="col-sm-6 col-xl-3">
                         <div class="about-maxtech pe-md-5 pe-xl-0">
-                            <a href="index.html">
-                                <img src="assets/img/Codefyinpng.png" style="width: 40%;" alt="Inovit">
+                            <a href="/">
+                                <img width="867" height="463" src="assets/img/Codefyinpng.png" style="width: 40%;" alt="Codefy home">
                             </a>
                             <p>Codefy is your digital partner for web development, IT services, and creative design.
                                 From startups to enterprises, we craft solutions that help businesses grow and succeed
@@ -963,8 +1167,8 @@
                             <ul>
                                 <li><a href="services.html"><i class="fas fa-chevron-double-right"></i>What We Do</a>
                                 </li>
-                                <li><a href="contact.html"><i class="fas fa-chevron-double-right"></i>About Us</a></li>
-                                <li><a href="services.html"><i class="fas fa-chevron-double-right"></i>IT Solutions</a>
+                                <li><a href="about.html"><i class="fas fa-chevron-double-right"></i>About Us</a></li>
+                                <li><a href="work/bci.html"><i class="fas fa-chevron-double-right"></i>BCI case study</a>
                                 </li>
 
 
@@ -980,11 +1184,11 @@
                                 <h3>Our Services</h3>
                             </div>
                             <ul>
-                                <li><a href="#"><i class="fas fa-chevron-double-right"></i>IT Solutions</a></li>
-                                <li><a href="#"><i class="fas fa-chevron-double-right"></i>Technology</a></li>
+                                <li><a href="services.html#it-services"><i class="fas fa-chevron-double-right"></i>IT support</a></li>
+                                <li><a href="website-development.html"><i class="fas fa-chevron-double-right"></i>Website development</a></li>
 
-                                <li><a href="#"><i class="fas fa-chevron-double-right"></i>digital marketing</a></li>
-                                <li><a href="#"><i class="fas fa-chevron-double-right"></i>Tech consultant</a></li>
+                                <li><a href="services.html#social-media"><i class="fas fa-chevron-double-right"></i>Social media</a></li>
+                                <li><a href="contact.html#quote"><i class="fas fa-chevron-double-right"></i>Tech consultation</a></li>
 
                             </ul>
                         </div>
@@ -1001,7 +1205,7 @@
                                         <i class="fal fa-map-marker-alt"></i>
                                     </div>
                                     <div class="contact-info">
-                                        <span>Kolkata , India</span>
+                                        <span>India</span>
                                     </div>
                                 </div>
                                 <div class="single-contact-info">
@@ -1023,7 +1227,7 @@
                                     </div>
                                     <div class="contact-info">
                                         <span>
-                                            <a href="mailto:codecanvasproject12@gmail.com"
+                                            <a href="mailto:codefywork@gmail.com"
                                                 style="color: #cecbcb;">codefywork@gmail.com</a>
                                         </span>
 
@@ -1033,11 +1237,7 @@
 
                             <div class="newsletter_widget">
                                 <div class="newsletter_box">
-                                    <form action="#">
-                                        <input type="email" placeholder="Enter email address" required>
-                                        <button class="submit-btn" type="submit"><i
-                                                class="fas fa-envelope-open"></i></button>
-                                    </form>
+                                    <a href="contact.html#quote" class="btn-style-one btn-item"><span class="btn-wrap"><span class="text-one">Discuss a project <i class="fal fa-arrow-right" aria-hidden="true"></i></span><span class="text-two" aria-hidden="true">Discuss a project <i class="fal fa-arrow-right" aria-hidden="true"></i></span></span></a>
                                 </div>
                             </div>
                         </div>
@@ -1053,17 +1253,15 @@
                     <div class="row">
                         <div class="col-md-6 col-12">
                             <div class="copy-rights">
-                                <p>&copy; <strong>Codefy</strong> 2025 | All Rights Reserved</p>
+                                <p>&copy; <strong>Codefy</strong> 2025–2026 | All Rights Reserved</p>
                             </div>
                         </div>
                         <div class="col-md-6 mt-2 mt-md-0 col-12 text-md-end">
                             <div class="social-links">
-                                <a href="https://www.facebook.com/share/19SGD8LQ9P/" target="_blank"><i
+                                <a aria-label="Codefy on Facebook" href="https://www.facebook.com/share/19SGD8LQ9P/" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-facebook"></i></a>
-                                <a href="https://www.instagram.com/codefy_03?igsh=bHlvam9jdDdkaDFt" target="_blank"><i
+                                <a aria-label="Codefy on Instagram" href="https://www.instagram.com/codefy_03/" target="_blank" rel="noopener noreferrer"><i
                                         class="fab fa-instagram"></i></a>
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-linkedin"></i></a>
                             </div>
                         </div>
                     </div>
@@ -1074,21 +1272,14 @@
 
     <!--  ALl JS Plugins
     ====================================== -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/modernizr.min.js"></script>
-    <script src="assets/js/jquery.easing.js"></script>
-    <script src="assets/js/popper.min.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-    <script src="assets/js/isotope.pkgd.min.js"></script>
-    <script src="assets/js/imageload.min.js"></script>
-    <script src="assets/js/scrollUp.min.js"></script>
-    <script src="assets/js/slick.min.js"></script>
-    <script src="assets/js/slick-animation.min.js"></script>
-    <script src="assets/js/magnific-popup.min.js"></script>
-    <script src="assets/js/wow.min.js"></script>
-    <script src="assets/js/metismenu.js"></script>
-    <script src="assets/js/nice-select2.js"></script>
-    <script src="assets/js/active.js"></script>
+    <script defer src="assets/js/jquery.min.js"></script>
+    <script defer src="assets/js/bootstrap.min.js"></script>
+    <script defer src="assets/js/scrollUp.min.js"></script>
+    <script defer src="assets/js/slick.min.js"></script>
+    <script defer src="assets/js/slick-animation.min.js"></script>
+    <script defer src="assets/js/magnific-popup.min.js"></script>
+    <script defer src="assets/js/wow.min.js"></script>
+    <script defer src="assets/js/active.js?v=codefy6"></script>
 </body>
 
 </html>

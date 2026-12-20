@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" font-family="Arial, sans-serif">
+<defs>
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dy="10" stdDeviation="10" flood-opacity=".18" flood-color="#061d35"/></filter>
+<linearGradient id="blue" x2="1" y2="1"><stop stop-color="#eef7ff"/><stop offset="1" stop-color="#b4d6f8"/></linearGradient><linearGradient id="tool" x2="1" y2="1"><stop stop-color="#6fa9e4"/><stop offset="1" stop-color="#254b87"/></linearGradient><g id="sheet"><rect width="114" height="146" rx="10" fill="#f8fcff"/></g>
+</defs>
+
+<rect width="640" height="280" fill="url(#blue)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".65"><circle cx="320" cy="140" r="132"/><circle cx="320" cy="140" r="166"/><circle cx="320" cy="140" r="200"/><circle cx="320" cy="140" r="234"/></g>
+<g filter="url(#shadow)">
+ <g transform="rotate(-12 205 145)"><use href="#sheet" x="144" y="72"/><rect x="158" y="91" width="46" height="23" rx="5" fill="#e5584e"/><text x="181" y="108" font-size="14" fill="white" font-weight="bold" text-anchor="middle">PDF</text><path d="M160 131h64m-64 12h76m-76 12h61m-61 12h70m-70 12h48" stroke="#d1ddee" stroke-width="5" stroke-linecap="round"/></g>
+ <g transform="rotate(12 440 145)"><use href="#sheet" x="382" y="64"/><rect x="398" y="89" width="82" height="66" rx="6" fill="#c7e5fd"/><circle cx="460" cy="106" r="9" fill="#ffbe55"/><path d="M398 148l24-33 20 23 14-13 24 23v7h-82z" fill="#5685be"/><path d="M402 170h68m-68 13h47" stroke="#d1ddee" stroke-width="5" stroke-linecap="round"/></g>
+ <rect x="247" y="41" width="146" height="192" rx="14" fill="white"/>
+ <path d="M269 172h99m-99 15h99m-99 15h68" stroke="#dbe6f4" stroke-width="6" stroke-linecap="round"/>
+ <rect x="277" y="63" width="85" height="85" rx="21" fill="url(#tool)"/>
+ <path d="m298 128 28-28m4-4 6-6" stroke="white" stroke-width="8" stroke-linecap="round"/>
+ <path fill="white" transform="translate(310 86) scale(0.67)" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15"/><path fill="white" transform="translate(340 114) scale(0.6)" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15"/>
+ <g transform="translate(378 215)"><circle r="27" fill="#3269aa" stroke="white" stroke-width="4"/><path d="m-10 0 7 7 13-15" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<path fill="#5281b8" transform="translate(140 51) scale(1)" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15"/><path fill="#5281b8" transform="translate(515 205) scale(0.9)" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15"/><path fill="white" transform="translate(527 183) scale(0.5)" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15"/>
+</svg>

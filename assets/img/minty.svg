@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" font-family="Arial, sans-serif">
+<defs>
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dy="10" stdDeviation="10" flood-opacity=".18" flood-color="#061d35"/></filter>
+<linearGradient id="forest" x2="1" y2="1"><stop stop-color="#1e5647"/><stop offset="1" stop-color="#0b2b23"/></linearGradient><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#f1f8eb"/><stop offset="1" stop-color="#a6bdb0"/></linearGradient><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".8" stop-color="#f9faf0"/><stop offset="1" stop-color="#b8c3bb"/></linearGradient>
+</defs>
+
+<rect width="640" height="280" fill="url(#forest)"/>
+<g fill="none" stroke="#9fecac" opacity=".18"><circle cx="320" cy="200" r="134"/><circle cx="320" cy="200" r="167"/><circle cx="320" cy="200" r="200"/><circle cx="320" cy="200" r="233"/><circle cx="320" cy="200" r="266"/></g>
+<ellipse cx="320" cy="244" rx="134" ry="13" fill="#031c15" opacity=".55"/>
+<g filter="url(#shadow)">
+ <path d="M196 183l21-56q6-14 24-14h158q18 0 24 14l21 56z" fill="url(#metal)"/>
+ <rect x="194" y="163" width="252" height="80" rx="20" fill="url(#metal)"/>
+ <rect x="208" y="176" width="224" height="53" rx="12" fill="#15352e"/>
+ <rect x="224" y="138" width="192" height="13" rx="6" fill="#0e271f"/>
+ <path d="M239 145V26l9 -6 9 6 9 -6 9 6 9 -6 9 6 9 -6 9 6 9 -6 9 6 9 -6 9 6 9 -6 9 6 9 -6 9 6 9 -6 9 6 V145Z" fill="url(#paper)"/>
+ <g fill="#15362b" font-family="monospace" font-size="12">
+ <text x="320" y="51" text-anchor="middle" font-size="16" font-weight="bold">Minty</text>
+ <path d="M253 62h134m-134 40h134" stroke="#8a9c93" stroke-dasharray="3 3"/>
+ <text x="253" y="79">Cappuccino × 2</text><text x="386" y="79" text-anchor="end">240</text>
+ <text x="253" y="95">Croissant</text><text x="386" y="95" text-anchor="end">100</text>
+ <text x="253" y="124" font-weight="bold" font-size="14">TOTAL</text><text x="386" y="124" text-anchor="end" font-weight="bold" font-size="14">₹340</text>
+ </g>
+ <circle cx="404" cy="202" r="6" fill="#dbff73"/><path d="M230 198h72m-72 8h72" stroke="#395c54" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(416 74)" filter="url(#shadow)"><circle r="25" fill="#dafe75"/><path d="m-10 0 7 7 13-15" fill="none" stroke="#163d2b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M185 105l-24-9m35-9-15-21m33 12-3-21" stroke="#dafe75" stroke-width="4" stroke-linecap="round"/>
+<path fill="#dafe75" transform="translate(480 143) scale(1)" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15"/><path fill="#dafe75" transform="translate(494 121) scale(0.52)" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15"/><path fill="#dafe75" transform="translate(135 189) scale(0.62)" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15"/>
+</svg>
