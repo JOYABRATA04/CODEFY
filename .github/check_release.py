@@ -14,6 +14,8 @@ from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://www.codefy.in/"
+PUBLIC_NAMES = {"assets/css/style.css": "assets/css/codefy.min.css",
+                "assets/js/active.js": "assets/js/codefy.min.js"}
 PAGES = {"", "services.html", "pricing.html", "contact.html", "about.html",
          "work/bci.html", "website-development.html", "products/docfixer.html",
          "products/minty.html"}
@@ -109,11 +111,18 @@ def verify(live):
         check(canonical == [url], "canonical on " + url)
         check(len(doc.all("h1")) == len(doc.all("main")) == 1, "headings on " + url)
         schema = json.loads(doc.schema)
-        check(schema["url"] == url, "structured data on " + url)
+        # The homepage groups its WebPage, organization and offers in a graph.
+        page = schema
+        if "@graph" in schema:
+            pages = [node for node in schema["@graph"]
+                     if node.get("@type") == "WebPage" and node.get("url") == url]
+            check(len(pages) == 1, "WebPage in structured data on " + url)
+            page = pages[0]
+        check(page.get("url") == url, "structured data on " + url)
         meta = {a.get("property", a.get("name")): a.get("content") for a in doc.all("meta")}
-        check(meta["og:url"] == url and meta["description"] == schema["description"], url)
+        check(meta["og:url"] == url and meta["description"] == page["description"], url)
         check("noindex" not in meta.get("robots", "").lower(), "robots on " + url)
-        for item in (schema["name"], meta["description"], meta["og:image"]):
+        for item in (page["name"], meta["description"], meta["og:image"]):
             check(item and item not in seen, "duplicate or missing metadata on " + url)
             seen.add(item)
         for tag, attrs in doc.tags:
@@ -124,7 +133,18 @@ def verify(live):
                 check(value not in ("", "#"), "placeholder on " + url)
                 target = urlsplit(urljoin(url, value))
                 if target.hostname == "www.codefy.in":
-                    check((ROOT / (target.path.lstrip("/") or "index.html")).is_file(), value)
+                    local = target.path.lstrip("/") or "index.html"
+                    if live:
+                        local = next((src for src, public in PUBLIC_NAMES.items()
+                                      if public == local), local)
+                    check((ROOT / local).is_file(), value)
+        if live:
+            for public in PUBLIC_NAMES.values():
+                check(public + "?v=" in source, "production asset " + public + " on " + url)
+                if not path:
+                    data = fetch(ORIGIN + public)
+                    check(data and "sourceMappingURL" not in data and "<html" not in data[:200],
+                          "production response for " + public)
         if path == "pricing.html":
             plans = {a["data-plan"]: a["href"] for a in doc.all("a") if "data-plan" in a}
             check(plans == {p: f"contact.html?plan={p}#quote" for p in
@@ -143,7 +163,9 @@ def verify(live):
     if live:
         fetch("https://codefy.in/", destination=ORIGIN)
         fetch(ORIGIN + "missing-codefy-release-check.html", missing=True)
-        print("OK apex redirect and 404 response")
+        for original in PUBLIC_NAMES:
+            fetch(ORIGIN + original, missing=True)
+        print("OK apex redirect, 404 response and retired source URLs")
 
 
 if __name__ == "__main__":
