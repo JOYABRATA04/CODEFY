@@ -93,13 +93,17 @@ def build(dest):
     pages = {name: COMMENTS.sub("", read(name).decode().replace("\r\n", "\n"))
              for name in sorted(PAGES)}
     pending = set().union(*(assets_in(page) for page in pages.values()))
+    unapproved = set()
     used = set()
     versions = {}
     while pending:
         path = pending.pop()
         if path in used:
             continue
-        require(path in allowed, "review asset and update public-assets.txt: " + path)
+        if path not in allowed:
+            # Never read unapproved inputs. Report all discovered paths together.
+            unapproved.add(path)
+            continue
         used.add(path)
         data = read(path)
         if path.endswith((".css", ".js")):
@@ -113,6 +117,8 @@ def build(dest):
         output = release.PUBLIC_NAMES.get(path, path)
         require(output not in files, "conflicting output " + output)
         files[output] = data
+    require(not unapproved, "review references before updating .github/public-assets.txt: "
+            + ", ".join(sorted(unapproved)))
     for name, page in pages.items():
         files[name] = render(name, page, versions).encode()
     dest.mkdir(parents=True)

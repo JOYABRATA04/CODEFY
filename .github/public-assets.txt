@@ -47,6 +47,7 @@ assets/img/icons/ux-design.png
 assets/img/icons/ux.png
 assets/img/icons/web.png
 assets/img/minty-showcase.svg
+assets/img/page-banner.webp
 assets/img/project/1.jpg
 assets/img/project/1.webp
 assets/img/project/2.jpg
