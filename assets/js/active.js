@@ -23,6 +23,27 @@
     }
   });
 
+  // Keep the desktop menu, drawer and fallback links in sync.
+  const menuLinks = document.querySelectorAll('.main-menu a, #mobile-menu a, .fallback-nav a');
+  function markCurrentPage() {
+    const path = location.pathname.replace(/index\.html$/, '');
+    const section = path === '/' && ['#products', '#projects'].includes(location.hash)
+      ? location.hash : '';
+    const parent = path.startsWith('/products/') ? '/#products' :
+      path.startsWith('/work/') ? '/#projects' :
+      path === '/website-development.html' ? '/services.html' : '';
+    menuLinks.forEach(link => {
+      const target = link.pathname.replace(/index\.html$/, '') + link.hash;
+      if (target === path + section || target === parent) {
+        link.setAttribute('aria-current', parent || section ? 'location' : 'page');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  }
+  markCurrentPage();
+  window.addEventListener('hashchange', markCurrentPage);
+
   if (!form) return;
   const plan = document.getElementById('plan');
   const selected = new URLSearchParams(location.search).get('plan');
@@ -41,11 +62,15 @@
     ['catalogue', 'Catalogue and quote requests'], ['minty', 'Minty']
   ]);
   const service = services.get(new URLSearchParams(location.search).get('service'));
-  if (service) document.getElementById('subject').value = service;
+  const subject = document.getElementById('subject');
+  if (service && plan.value === 'custom') subject.value = service;
+  const counter = document.getElementById('brief-count');
+  const message = document.getElementById('message');
   function topic() {
-    return 'Codefy enquiry — ' + (plan.value === 'custom' && service ? service : plan.selectedOptions[0].textContent);
+    return 'Codefy enquiry — ' + (plan.value === 'custom' && service && subject.value === service ? service : plan.selectedOptions[0].textContent);
   }
   function resetDraft() {
+    if (counter) counter.textContent = message.value.length + ' / ' + message.maxLength;
     status.textContent = '';
     copy.hidden = true;
     copy.value = '';
@@ -57,6 +82,12 @@
     return [topic(), 'Name: ' + data.get('fname').trim(),
       ...['email', 'phone', 'subject'].map(key => data.get(key).trim()).filter(Boolean),
       '', data.get('message').trim()].join('\r\n');
+  }
+  // A required text field must contain more than spaces.
+  for (const field of [document.getElementById('fname'), message]) {
+    field.addEventListener('input', function () {
+      field.setCustomValidity(field.value && !field.value.trim() ? 'Please enter more than spaces.' : '');
+    });
   }
   form.addEventListener('input', resetDraft);
   plan.addEventListener('change', resetDraft);
@@ -75,6 +106,7 @@
     else window.location.href = url;
   });
   document.getElementById('copy-brief').addEventListener('click', async function () {
+    if (!form.reportValidity()) return;
     const text = brief();
     try {
       await navigator.clipboard.writeText(text);
@@ -82,6 +114,7 @@
     } catch {
       copy.hidden = false;
       copy.value = text;
+      copy.focus();
       copy.select();
       status.textContent = 'Copy the selected text and send it to Codefy.';
     }
@@ -275,14 +308,17 @@
       }
     }
 
-    const header = document.querySelector("header");
-    const wideScreen = window.matchMedia("(min-width: 768px)");
-    function syncHeader() {
-      header.classList.toggle("sticky", wideScreen.matches && window.scrollY > 100);
+    // The inner-page header stays in flow with CSS sticky positioning.
+    if (!document.body.classList.contains('inner-page')) {
+      const header = document.querySelector("header");
+      const wideScreen = window.matchMedia("(min-width: 768px)");
+      function syncHeader() {
+        header.classList.toggle("sticky", wideScreen.matches && window.scrollY > 100);
+      }
+      syncHeader();
+      window.addEventListener("scroll", syncHeader, { passive: true });
+      window.addEventListener("resize", syncHeader);
     }
-    syncHeader();
-    window.addEventListener("scroll", syncHeader, { passive: true });
-    window.addEventListener("resize", syncHeader);
 
     const nav = document.querySelector('.mobile-nav');
     const toggle = document.getElementById('hamburger');

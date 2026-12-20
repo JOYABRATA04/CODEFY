@@ -53,81 +53,13 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/codefy-icons.css">
-    <link rel="stylesheet" href="assets/css/animate.css">
     <link rel="stylesheet" href="assets/css/metismenu.css">
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/style.css?v=codefy7">
+    <link rel="stylesheet" href="assets/css/style.css?v=codefy10">
 </head>
 
-<body class="body-wrapper">
-    <!-- preloader -->
+<body class="body-wrapper inner-page">
     <a class="visually-hidden-focusable skip-content" href="#main">Skip to content</a>
-    <div id="preloader" class="preloader" aria-hidden="true">
-        <div class="animation-preloader">
-            <div class="spinner">
-            </div>
-            <div class="txt-loading">
-                <span data-text-preloader="C" class="letters-loading">
-                    C
-                </span>
-                <span data-text-preloader="O" class="letters-loading">
-                    O
-                </span>
-                <span data-text-preloader="D" class="letters-loading">
-                    D
-                </span>
-                <span data-text-preloader="E" class="letters-loading">
-                    E
-                </span>
-                <span data-text-preloader="F" class="letters-loading">
-                    F
-                </span>
-                <span data-text-preloader="Y" class="letters-loading">
-                    Y
-                </span>
-                <!-- <span data-text-preloader="N" class="letters-loading">
-                    N
-                </span>
-                <span data-text-preloader="V" class="letters-loading">
-                    V
-                </span>
-                <span data-text-preloader="A" class="letters-loading">
-                    A
-                </span>
-                <span data-text-preloader="S" class="letters-loading">
-                    S
-                </span> -->
-            </div>
-            <p class="text-center">Loading</p>
-        </div>
-        <div class="loader">
-            <div class="row">
-                <div class="col-3 loader-section section-left">
-                    <div class="bg"></div>
-                </div>
-                <div class="col-3 loader-section section-left">
-                    <div class="bg"></div>
-                </div>
-                <div class="col-3 loader-section section-right">
-                    <div class="bg"></div>
-                </div>
-                <div class="col-3 loader-section section-right">
-                    <div class="bg"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        // Show the loader only after registering its independent exit.
-        (function (loader) {
-            if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-            function finish() { loader.classList.add('loaded'); }
-            document.addEventListener('DOMContentLoaded', finish, {once:true});
-            setTimeout(finish, 1200);
-            loader.classList.add('loading');
-        })(document.getElementById('preloader'));
-    </script>
     <div role="region" aria-label="Contact and social links" class="top-bar-wrapper d-none d-sm-block">
         <div class="container d-flex justify-content-between align-items-center">
             <div class="top-left">
@@ -171,7 +103,7 @@
                                 </li>
                                 <li><a href="/#products">Products</a></li>
                                 <li><a href="/#projects">Projects</a></li>
-                                <li><a href="pricing.html">pricing</a>
+                                <li><a href="pricing.html" aria-current="page">Pricing</a>
 
                                 </li>
 
@@ -206,7 +138,7 @@
 
                                     <li><a href="/#products">Products</a></li>
                                     <li><a href="/#projects">Projects</a></li>
-                                    <li><a href="pricing.html">Pricing</a></li>
+                                    <li><a href="pricing.html" aria-current="page">Pricing</a></li>
                                     <li><a href="contact.html">Contact</a></li>
                                 </ul>
                             </nav>
@@ -236,9 +168,9 @@
                                 <a class="btn-style-two btn-item" href="contact.html#quote">
                                     <div class="btn-wrap">
                                         <span class="text-one">Free Consulting <i
-                                                class="fa-solid fa-arrow-right fa-fw"></i></span>
+                                                class="fal fa-arrow-right fa-fw" aria-hidden="true"></i></span>
                                         <span class="text-two" aria-hidden="true">Free Consulting <i
-                                                class="fa-solid fa-arrow-right fa-fw"></i></span>
+                                                class="fal fa-arrow-right fa-fw" aria-hidden="true"></i></span>
                                     </div>
                                 </a>
                             </div>
@@ -252,244 +184,207 @@
     <nav class="fallback-nav" aria-label="Quick links">
         <a href="/">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
         <a href="/#products">Products</a><a href="/#projects">Projects</a>
-        <a href="pricing.html">Pricing</a><a href="contact.html">Contact</a>
+        <a href="pricing.html" aria-current="page">Pricing</a><a href="contact.html">Contact</a>
     </nav>
-    <main id="main">
-
-    <div class="page-banner-wrap text-center bg-cover" style="background-image: url('assets/img/page-banner.webp')">
-        <div class="container">
-            <div class="page-heading text-white">
-                <h1>Website pricing</h1>
-            </div>
-            <nav>
-                <ol class="breadcrumb">
-                    <li class="breadcrumb-item"><a href="/">Home</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">pricing</li>
-                </ol>
-            </nav>
+    <main id="main" class="website-pricing">
+    <div class="page-lead">
+        <svg class="page-lines" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true" fill="none">
+            <g id="page-trace" stroke="currentColor">
+                <path d="M0 18 202 119h148l114 57M0 52l172 86h94l120 60M0 86l146 73h68l102 51M0 120l120 60h36l90 45M0 154l142 71"/>
+                <path d="M0 52l172 86h94l56 28M0 120l120 60h36l38 19" stroke="#e44d26"/>
+                <g fill="#ff815e" stroke="none"><circle cx="172" cy="138" r="3"/><circle cx="350" cy="119" r="3"/><circle cx="156" cy="180" r="3"/></g>
+            </g>
+            <use href="#page-trace" transform="translate(1440 0) scale(-1 1)"/>
+        </svg>
+        <div class="container section-title section-title-service">
+            <nav aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Pricing</span></nav>
+            <h1>Website <span class="short-word">pricing</span></h1>
+            <p>Compare project costs, features and support for your next website. Choose a starting point based on how often your content changes and what visitors need to do.</p>
         </div>
     </div>
-
-    <section class="our-pricing-plan-wrapper section-padding">
         <div class="container">
-            <div class="col-lg-8 offset-lg-2 text-center col-12">
-                <div class="section-title">
-                    <span>pricing</span>
-                    <h2>Web Development Plans</h2>
+            <nav class="plan-jump" aria-label="Jump to a website plan">
+                <a href="#starter">Starter<strong>₹4,999</strong></a>
+                <a href="#business">Business<strong>₹9,999</strong></a>
+                <a href="#premium">Premium<strong>₹14,999</strong></a>
+            </nav>
+            <section class="plan-grid" aria-label="Website development plans">
+                <article id="starter" class="single-pricing-plan" aria-labelledby="starter-title">
+                    <div class="plan-title">
+                        <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                            <g transform="translate(0 8)">
+                                <path fill="currentColor" fill-opacity=".16" d="M4 14 24 4l20 10-20 10z"/>
+                            </g>
+                        </svg>
+                        <h2 id="starter-title">Starter</h2>
+                    </div>
+                    <p class="plan-use">Show your work and give visitors a way to get in touch.</p>
+                    <p class="plan-value"><strong>₹4,999</strong> / project</p>
+                    <dl>
+                        <div><dt>Website size</dt><dd>1–3 pages</dd></div>
+                        <div><dt>Free support</dt><dd>1 month</dd></div>
+                    </dl>
+                    <ul>
+                        <li>Static portfolio or personal site</li>
+                        <li>Mobile-friendly layout</li>
+                        <li>Custom graphics</li>
+                        <li>7-day target once content is ready</li>
+                    </ul>
+                    <a class="btn-style-one btn-item" href="contact.html?plan=starter#quote" data-plan="starter">
+                        <span class="btn-wrap">
+                            <span class="text-one">Get Starter quote <i class="fal fa-arrow-right" aria-hidden="true"></i></span>
+                            <span class="text-two" aria-hidden="true">Get Starter quote <i class="fal fa-arrow-right"></i></span>
+                        </span>
+                    </a>
+                </article>
+                <article id="business" class="single-pricing-plan recommended" aria-labelledby="business-title">
+                    <div class="plan-title">
+                        <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                            <g transform="translate(0 4)">
+                                <path fill="currentColor" fill-opacity=".16" d="M4 14 24 4l20 10-20 10z"/><path d="M4 22l20 10 20-10"/>
+                            </g>
+                        </svg>
+                        <h2 id="business-title">Business</h2><span class="plan-badge">Recommended</span>
+                    </div>
+                    <p class="plan-use">Let your team update services or publish blog posts.</p>
+                    <p class="plan-value"><strong>₹9,999</strong> / project</p>
+                    <dl>
+                        <div><dt>Website size</dt><dd>Up to 6 pages</dd></div>
+                        <div><dt>Free support</dt><dd>6 months</dd></div>
+                    </dl>
+                    <ul>
+                        <li>Admin panel with blog or services</li>
+                        <li>Fast, mobile-friendly pages</li>
+                        <li>SEO titles and descriptions</li>
+                        <li>Social media integration</li>
+                    </ul>
+                    <a class="btn-style-one btn-item" href="contact.html?plan=business#quote" data-plan="business">
+                        <span class="btn-wrap">
+                            <span class="text-one">Get Business quote <i class="fal fa-arrow-right" aria-hidden="true"></i></span>
+                            <span class="text-two" aria-hidden="true">Get Business quote <i class="fal fa-arrow-right"></i></span>
+                        </span>
+                    </a>
+                </article>
+                <article id="premium" class="single-pricing-plan" aria-labelledby="premium-title">
+                    <div class="plan-title">
+                        <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                            <g transform="translate(0 0)">
+                                <path fill="currentColor" fill-opacity=".16" d="M4 14 24 4l20 10-20 10z"/><path d="M4 22l20 10 20-10"/><path d="M4 30l20 10 20-10"/>
+                            </g>
+                        </svg>
+                        <h2 id="premium-title">Premium</h2>
+                    </div>
+                    <p class="plan-use">Take payments or collect detailed project enquiries.</p>
+                    <p class="plan-value"><strong>₹14,999</strong> / project</p>
+                    <dl>
+                        <div><dt>Website size</dt><dd>Up to 12 pages</dd></div>
+                        <div><dt>Free support</dt><dd>9 months</dd></div>
+                    </dl>
+                    <ul>
+                        <li>Custom features and dynamic pages</li>
+                        <li>Payment or enquiry form integration</li>
+                        <li>Enhanced SEO setup</li>
+                        <li>Speed and security optimisation</li>
+                    </ul>
+                    <a class="btn-style-one btn-item" href="contact.html?plan=premium#quote" data-plan="premium">
+                        <span class="btn-wrap">
+                            <span class="text-one">Get Premium quote <i class="fal fa-arrow-right" aria-hidden="true"></i></span>
+                            <span class="text-two" aria-hidden="true">Get Premium quote <i class="fal fa-arrow-right"></i></span>
+                        </span>
+                    </a>
+                </article>
+            </section>
+            <p class="plan-note">Prices in INR. Confirm taxes, hosting, domain and third-party costs in your quote. <a href="#costs">See cost details</a></p>
+            <section class="custom-quote" aria-labelledby="custom-title">
+                <div>
+                    <h2 id="custom-title">Need a custom solution?</h2>
+                    <p>For SaaS products, enterprise systems or mobile apps, share your workflow and the integrations you need.</p>
                 </div>
+                <a class="btn-style-one btn-item" href="contact.html#quote">
+                        <span class="btn-wrap">
+                            <span class="text-one">Discuss a project <i class="fal fa-arrow-right" aria-hidden="true"></i></span>
+                            <span class="text-two" aria-hidden="true">Discuss a project <i class="fal fa-arrow-right"></i></span>
+                        </span>
+                    </a>
+            </section>
+            <section class="quote-terms" id="costs" aria-labelledby="cost-title">
+                <div class="section-title section-title-service">
+                    <span>// Before you book</span>
+                    <h2 id="cost-title">Pricing questions</h2>
+                    <p>Planning your first site? <a href="website-development.html">See how we build websites</a>.</p>
+                </div>
+                <div>
+                    <details>
+                        <summary>What will I pay now and at renewal?</summary>
+                        <p>Start with the project price. For example, a Business website starts at ₹9,999. Confirm which costs the quote covers and add only the agreed extras and applicable taxes.</p>
+                        <p>Ask for separate first-year and renewal prices for your domain, hosting, business email and paid integrations. Include any ongoing maintenance you choose.</p>
+                    </details>
+                    <details>
+                        <summary>When are payments due?</summary>
+                        <p>We usually take 50% in advance and 50% on delivery. For larger projects, we can agree on smaller payments tied to milestones.</p>
+                    </details>
+                    <details>
+                        <summary>How soon can my website go live?</summary>
+                        <p>A basic site usually takes 7–10 days. For Starter, we aim for seven days once the brief, text and images are ready. Agree on a launch date after confirming the pages, features and review schedule.</p>
+                    </details>
+                    <details>
+                        <summary>Can my team edit the site or add integrations?</summary>
+                        <p>Starter pages are static. Business includes an admin panel. Specify which pages your team needs to edit. For Premium, describe the steps a customer takes, such as selecting products and requesting a quote. Custom integrations and provider fees are agreed separately.</p>
+                    </details>
+                    <details>
+                        <summary>What about revisions, ownership and support?</summary>
+                        <p>Before booking, confirm revision rounds, source file and content ownership, domain access and handover. Agree on the support start date, which fixes are covered and the cost of new features.</p>
+                    </details>
+                    <details>
+                        <summary>Can you upgrade my existing website?</summary>
+                        <p>Yes. We quote redesigns, mobile improvements, performance and SEO work, new graphics and content, and features such as bookings or payments separately. Send your website address and the changes you want for an estimate.</p>
+                    </details>
+                </div>
+            </section>
+        </div>
+
+    <section class="project-guide" aria-labelledby="guide-title">
+        <div class="container">
+            <div class="section-title section-title-service">
+                <span>// Choosing a plan</span>
+                <h2 id="guide-title">Which website fits <span class="short-word">your business?</span></h2>
             </div>
-
-            <div class="row">
-                <div class="col-xl-4 col-md-6 col-12">
-                    <div class="single-pricing-plan plan-1">
-                        <div class="plan-title">
-                            <h2>Starter Plan</h2>
-
-                        </div>
-                        <div class="plan-value">
-                            <span>₹4,999</span>
-                        </div>
-                        <div class="plan-buy-btn">
-                            <p>1–3 static pages for a portfolio or personal site </p>
-                            <a href="contact.html?plan=starter#quote" class="theme-btn" data-plan="starter">Ask about Starter <i
-                                    class="fal fa-long-arrow-right"></i></a>
-                        </div>
-                        <ul class="plan-service-list">
-                            <li> Mobile Responsive Design</li>
-                            <li> 7-day target for a ready brief</li>
-                            <li> Custom graphics </li>
-                            <li> 1 Month Free Support </li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-xl-4 col-md-6 col-12">
-                    <div class="single-pricing-plan active plan-2">
-                        <div class="plan-title">
-                            <h2>Business Plan</h2>
-                        </div>
-                        <div class="plan-value">
-                            <span>₹9,999 </span>
-                        </div>
-                        <div class="plan-buy-btn">
-                            <p> Business website with an admin panel (up to 6 pages) </p>
-                            <a href="contact.html?plan=business#quote" class="theme-btn" data-plan="business">Discuss Business <i
-                                    class="fal fa-long-arrow-right"></i></a>
-                        </div>
-                        <ul class="plan-service-list">
-                            <li> Mobile Friendly + Fast Loading </li>
-                            <li> Basic SEO for page titles and descriptions</li>
-                            <li> Blog/Service Section</li>
-                            <li> Social Media Integration</li>
-                            <li> 6 Months Free Support </li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-xl-4 col-md-6 col-12">
-                    <div class="single-pricing-plan plan-3">
-                        <div class="plan-title">
-                            <h2> Premium Plan </h2>
-                        </div>
-                        <div class="plan-value">
-                            <span> ₹14,999</span>
-                        </div>
-                        <div class="plan-buy-btn">
-                            <p>Advanced Website (up to 12 pages) </p>
-                            <a href="contact.html?plan=premium#quote" class="theme-btn" data-plan="premium">Request Premium <i
-                                    class="fal fa-long-arrow-right"></i></a>
-                        </div>
-                        <ul class="plan-service-list">
-                            <li>Custom Features & Dynamic Content </li>
-                            <li> Payment or enquiry form integration </li>
-                            <li>Custom integrations by agreement</li>
-                            <li> Enhanced SEO Setup</li>
-                            <li> Security & Speed Optimization </li>
-                            <li>9 Months Free Support </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="quote-terms">
-                <h2>What goes into your quote?</h2>
-                <p>Prices are in Indian rupees. We generally split payment between a 50% advance and 50% on delivery. Larger projects may use smaller milestones.</p>
-                <details open>
-                    <summary>Which plan fits my website?</summary>
-                    <p>Choose Starter for a single introduction or a Home, Work and Contact site. A basic site usually takes 7–10 days. Agree on a start date once your content is ready.</p>
-                    <p>Choose Business for a site your team can update. For example, combine Home, About, Services, Work, Blog and Contact. Specify which content needs editing and confirm the SEO checklist.</p>
-                    <p>For Premium, describe the workflow you need. A product catalogue could send an item and quantity to your sales team for a quote. Agree the integration and any provider fees before work starts.</p>
-                </details>
-                <details>
-                    <summary>What will I pay in year one and at renewal?</summary>
-                    <p>Ask for a separate line for each domain, hosting plan, business mailbox and paid integration. Confirm applicable taxes and which charges the plan covers.</p>
-                    <p>For example, start a Business estimate at ₹9,999. Add only the agreed extras and applicable taxes. For renewal, total the recurring provider fees and any maintenance you choose. Redesigns and upgrades are quoted separately.</p>
-                </details>
-                <details>
-                    <summary>How do revisions, ownership and support work?</summary>
-                    <p>Before booking, agree on revision rounds, ownership of source files and content, domain access and handover. Confirm the support start date, which fixes are covered and how new features will be priced.</p>
-                </details>
-            </div>
-            <div class="row">
-                <div class="col">
-                    <div class="moreservice" style="padding: 50px; margin-top: 40px; background-color: #161D27;">
-                        <h2 style="color: #fff;"> Website Renewal & Upgrade Services (price depends on complexity) </h2>
-                        <ul>
-                            <li><strong>Website Redesign</strong> → Give your old site a brand-new look with modern
-                                layouts and engaging visuals.</li>
-                            <li><strong>Performance Upgrade</strong> → Faster loading speed, better SEO, and smooth
-                                navigation.</li>
-                            <li><strong>Mobile Optimization</strong> → Make your website 100% mobile-friendly and
-                                responsive.</li>
-                            <li><strong>Content & Graphics Update</strong> → Refresh banners, images, and text with the
-                                latest designs.</li>
-                            <li><strong>Feature Enhancement</strong> → Add new functions like contact forms, payment
-                                gateway, booking system, etc.</li>
-                        </ul>
-
-
-                    </div>
-                </div>
+            <div class="guide-list">
+                        <article>
+                            <h3>Starter · A portfolio that leads to a conversation</h3>
+                            <p>A consultant could use three static pages to explain a service, show selected work and offer a way to get in touch. If you already have the text, images and contact details, share them with your brief. Frequent updates by your own team are a reason to consider Business.</p>
+                        </article>
+                        <article>
+                            <h3>Business · A site your team can update</h3>
+                            <p>A training provider might need Home, Courses, About, Events, Blog and Contact. The key decision is which content staff can edit in the admin panel. Share a sample course listing and say how often prices, dates and descriptions change. Confirm those editing controls in your quote.</p>
+                        </article>
+                        <article>
+                            <h3>Premium · A customer action beyond browsing</h3>
+                            <p>A catalogue might let buyers select an item, specify quantity and send an enquiry to sales. A payment flow needs different steps, including confirmation and a way to handle an unsuccessful payment. Bring an example of the journey you want. We’ll identify the integration, provider fees and any custom development to quote separately.</p>
+                        </article>
             </div>
         </div>
     </section>
-
-    <!-- <section class="our-pricing-plan-wrapper section-padding">
-        <div class="container">
-            <div class="col-lg-8 offset-lg-2 text-center col-12">
-                <div class="section-title">
-                    <span>pricing</span>
-                    <h2> Graphics Design Plans</h2>
-                </div>
-            </div>
-
-            <div class="row">
-                <div class="col-xl-4 col-md-6 col-12">
-                    <div class="single-pricing-plan plan-1">
-                        <div class="plan-title">
-                            <h2>Regular</h2>
-                        </div>
-                        <div class="plan-value">
-                            <span>$100</span> USD Billed monthly
-                        </div>
-                        <div class="plan-buy-btn">
-                            <p>Basic plan for small businesses that includes one month.</p>
-                            <a href="pricing.html" class="theme-btn">Purchase Now <i
-                                    class="fal fa-long-arrow-right"></i></a>
-                        </div>
-                        <ul class="plan-service-list">
-                            <li>1 Warehouse</li>
-                            <li class="no">Custom Business Rules</li>
-                            <li>Real Time Rate Shopping</li>
-                            <li>100% Insurance</li>
-                            <li>50 Freight Shipments</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-xl-4 col-md-6 col-12">
-                    <div class="single-pricing-plan active plan-2">
-                        <div class="plan-title">
-                            <h2>Primary</h2>
-                        </div>
-                        <div class="plan-value">
-                            <span>$110</span> USD Billed monthly
-                        </div>
-                        <div class="plan-buy-btn">
-                            <p>Core plan for small businesses that includes one month.</p>
-                            <a href="pricing.html" class="theme-btn">Purchase Now <i
-                                    class="fal fa-long-arrow-right"></i></a>
-                        </div>
-                        <ul class="plan-service-list">
-                            <li>2 Warehouse</li>
-                            <li>Custom Business Rules</li>
-                            <li>Real Time Rate Shopping</li>
-                            <li>100% Insurance</li>
-                            <li>200 Freight Shipments</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-xl-4 col-md-6 col-12">
-                    <div class="single-pricing-plan plan-3">
-                        <div class="plan-title">
-                            <h2>Advance</h2>
-                        </div>
-                        <div class="plan-value">
-                            <span>$150</span> USD Billed monthly
-                        </div>
-                        <div class="plan-buy-btn">
-                            <p>Pro plan for big businesses that includes one month.</p>
-                            <a href="pricing.html" class="theme-btn">Purchase Now <i
-                                    class="fal fa-long-arrow-right"></i></a>
-                        </div>
-                        <ul class="plan-service-list">
-                            <li>5 Warehouse</li>
-                            <li>Custom Business Rules</li>
-                            <li>Real Time Rate Shopping</li>
-                            <li>100% Insurance</li>
-                            <li>500 Freight Shipments</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
 
     <section class="cta-banner-wrapper">
         <div class="container">
             <div class="cta-banner-box section-padding bg-cover"
                 data-background="assets/img/cta-banner-bg.webp">
                 <div class="row align-center">
-                    <div class="col-xl-7 text-center text-xl-start offset-xl-1 offset-xl-1">
-                        <div class="section-title cta-section-title mb-0">
+                    <div class="col-xl-7 text-center text-xl-start offset-xl-1">
+                        <div class="section-title section-title-service cta-section-title mb-0">
                             <span>Get A Quote</span>
-                            <h2 class="mb-md-0">Do You Need Help For Your Next Projects ?</h2>
+                            <h2 class="mb-md-0">Unsure which plan fits?</h2>
                         </div>
                     </div>
                     <div class="col-xl-4 mt-4 mt-xl-0 text-center">
                         <!-- Button Box -->
                         <a class="btn-style-one btn-item" href="contact.html#quote">
                             <div class="btn-wrap">
-                                <span class="text-one">Project With Us <i
-                                        class="fa-solid fa-arrow-right fa-fw"></i></span>
-                                <span class="text-two" aria-hidden="true">Project With Us <i
-                                        class="fa-solid fa-arrow-right fa-fw"></i></span>
+                                <span class="text-one">Talk to Codefy <i
+                                        class="fal fa-arrow-right fa-fw" aria-hidden="true"></i></span>
+                                <span class="text-two" aria-hidden="true">Talk to Codefy <i
+                                        class="fal fa-arrow-right fa-fw" aria-hidden="true"></i></span>
                             </div>
                         </a>
                     </div>
@@ -631,8 +526,7 @@
     ====================================== -->
     <script defer src="assets/js/jquery.min.js"></script>
     <script defer src="assets/js/scrollUp.min.js"></script>
-    <script defer src="assets/js/wow.min.js"></script>
-    <script defer src="assets/js/active.js?v=codefy6"></script>
+    <script defer src="assets/js/active.js?v=codefy10"></script>
 </body>
 
 </html>
