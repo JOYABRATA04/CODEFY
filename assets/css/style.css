@@ -11609,3 +11609,46 @@ html:not(.navigation-ready) .accordion-collapse { display:block; }
     .story-actions .btn-item, .draft-options .btn-item { width:100%; }
     .direct-options { gap: 4px 16px; }
 }
+
+/* Use the same container edges for the contact strip and navigation. */
+.top-bar-wrapper .top-left,
+.top-bar-wrapper .contact-group {
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+.top-bar-wrapper .top-left { flex-wrap: wrap; gap: 0 28px; }
+.top-bar-wrapper .contact-group { gap: 6px; white-space: nowrap; }
+.top-bar-wrapper .top-left a,
+.top-bar-wrapper .top-left i { margin: 0; padding: 0; }
+.top-bar-wrapper .top-left i { font-size: 14px; }
+.top-bar-wrapper .social-pages { display: flex; gap: 8px; margin: 0; }
+.top-bar-wrapper .social-pages a {
+    display: grid;
+    place-items: center;
+    margin: -4px 0;
+    height: 36px;
+}
+@media (max-width: 991.98px) {
+    .top-bar-wrapper .top-left {
+        width: 100%;
+        justify-content: space-between;
+        column-gap: 8px;
+    }
+    .header-1 .mobile-nav-wrap { display: flex; justify-content: flex-end; }
+    .header-1 #hamburger {
+        display: inline-flex;
+        align-items: center;
+        justify-content: flex-end;
+        width: 44px;
+        height: 44px;
+        cursor: pointer;
+    }
+    .header-1 .logo a { margin: 0; }
+    .header-1 .logo img { display: block; }
+    .mobile-nav { max-width: 100vw; height: 100dvh; }
+}
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .top-bar-wrapper .contact-group { gap: 4px; }
+    .top-bar-wrapper .top-left a, .top-bar-wrapper .top-left i { font-size: 13px; }
+}
